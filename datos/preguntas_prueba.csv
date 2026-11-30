@@ -1,0 +1,21 @@
+pregunta,fuente_esperada
+"Si escribo un sábado por la tarde, ¿me atenderá alguien o tendré que esperar?",01_horario_atencion
+He comprado por 54 euros: ¿tengo que pagar los portes?,02_plazos_y_costes_de_envio
+¿El tiempo de transporte empieza el día en que pago o al salir el paquete del almacén?,02_plazos_y_costes_de_envio
+Quiero mandar mi compra a otro país europeo: ¿cómo averiguo si hacéis entregas allí?,03_envios_internacionales
+¿El chatbot puede decirme en qué calle está ahora mismo el repartidor?,04_seguimiento_del_pedido
+Mi compra todavía pone pendiente; ¿la puedo anular desde mi cuenta?,05_cancelar_un_pedido
+"El pedido ya está en preparación, ¿por qué no me deja cancelarlo directamente?",05_cancelar_un_pedido
+"Confirmé el pedido con un domicilio incorrecto, ¿qué hago para corregirlo?",06_cambiar_la_direccion_de_envio
+"Recibí un artículo hace cuatro semanas, ¿todavía puedo pedir su devolución?",07_devoluciones
+Quisiera sustituir un producto por otro distinto: ¿tengo que conservar el embalaje?,08_cambios_de_producto
+"Quiero pagar con Bizum en lugar de tarjeta, ¿se puede?",09_metodos_de_pago
+No veo el justificante de una compra: ¿cómo consigo que me mandéis la factura?,10_facturas
+"Perdí la clave para entrar en mi perfil, ¿cómo puedo recuperarla?",11_cuenta_y_contrasena
+¿Puedo solicitar que eliminéis los datos personales que conserváis sobre mí?,12_datos_personales_y_privacidad
+"Al abrir la caja vi que el artículo estaba roto, ¿qué información os tengo que facilitar?",13_incidencias_con_pedidos
+¿Me está contestando un programa o un empleado? Prefiero hablar con alguien.,14_sobre_el_asistente_y_atencion_humana
+Estoy descontenta con el trato recibido; ¿cómo os hago llegar una reclamación?,15_sugerencias_y_reclamaciones
+¿Tenéis una tienda física en Bilbao para recoger productos allí?,NINGUNA
+¿Qué rebaja exacta tendrá un portátil en las ofertas del próximo mes?,NINGUNA
+¿Cuántas personas forman actualmente la plantilla de la empresa?,NINGUNA
