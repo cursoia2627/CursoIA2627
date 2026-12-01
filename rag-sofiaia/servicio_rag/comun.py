@@ -4,7 +4,13 @@ Está en un único sitio para garantizar que el índice (documentos) y la API
 (preguntas) usan EXACTAMENTE el mismo modelo de embeddings.
 Si cambias MODELO, hay que regenerar el índice con build_index.py.
 """
+import gc
 import os
+
+# Limitar hilos de C++/OpenMP antes de importar numpy y fastembed
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
 
 import numpy as np
 from fastembed import TextEmbedding
@@ -23,12 +29,17 @@ _modelo = None
 def cargar_modelo():
     global _modelo
     if _modelo is None:
-        _modelo = TextEmbedding(model_name=MODELO, cache_dir=CACHE)
+        _modelo = TextEmbedding(
+            model_name=MODELO,
+            cache_dir=CACHE,
+            threads=1,  # Evita reservar memoria para múltiples hilos en ONNX
+        )
+        gc.collect()  # Libera la memoria temporal usada al descomprimir/cargar
     return _modelo
 
 
 def vectorizar(textos):
-    """Devuelve una matriz float32 (n, dim) con los vectores normalizados.
+     """Devuelve una matriz float32 (n, dim) con los vectores normalizados.
 
     Con vectores normalizados, el producto escalar equivale a la similitud
     del coseno: 1 = idénticos, cerca de 0 = nada que ver.

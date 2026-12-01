@@ -10,6 +10,7 @@ Variables de entorno:
   RAG_API_KEY   clave que debe enviar el chat en la cabecera X-API-Key (OBLIGATORIA en Render)
   RAG_UMBRAL    similitud mínima para aceptar un fragmento (por defecto 0.35)
 """
+import gc
 import json
 import logging
 import os
@@ -20,7 +21,7 @@ import faiss
 from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, Field
 
-from comun import MODELO, RUTA, cargar_modelo, vectorizar
+from comun import MODELO, RUTA, vectorizar
 
 log = logging.getLogger("rag")
 API_KEY = os.environ.get("RAG_API_KEY")
@@ -38,11 +39,17 @@ async def lifespan(app):
             f"El índice se generó con {meta['modelo']} y la API usa {MODELO}. "
             "Ejecuta de nuevo build_index.py."
         )
-    estado["indice"] = faiss.read_index(os.path.join(RUTA, "artefacto.faiss"))
+    # MMAP lee el índice desde disco sin cargar todo el bloque en RAM
+    estado["indice"] = faiss.read_index(
+        os.path.join(RUTA, "artefacto.faiss"), faiss.IO_FLAG_MMAP
+    )
     with open(os.path.join(RUTA, "fragmentos.json"), encoding="utf-8") as f:
         estado["fragmentos"] = json.load(f)
     estado["meta"] = meta
-    cargar_modelo()  # lo carga ahora y no en la primera pregunta
+    
+    # Eliminamos cargar_modelo() de aquí: se cargará bajo demanda en la primera consulta
+    gc.collect()
+
     if not API_KEY:
         log.warning("RAG_API_KEY no está definida: la API está abierta. Solo vale para pruebas locales.")
     yield
@@ -54,7 +61,7 @@ app = FastAPI(title="Servicio RAG de SofíaIA", lifespan=lifespan)
 class Consulta(BaseModel):
     pregunta: str = Field(min_length=2, max_length=500)
     k: int = Field(default=3, ge=1, le=5)
-    umbral: float | None = Field(default=None, ge=0, le=1)  # solo para calibrar
+    umbral: float | None = Field(default=None, ge=0, le=1)
 
 
 def autorizar(clave):
