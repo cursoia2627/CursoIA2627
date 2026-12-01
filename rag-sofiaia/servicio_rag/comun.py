@@ -40,10 +40,9 @@ def cargar_modelo():
 
 def vectorizar(textos):
      """Devuelve una matriz float32 (n, dim) con los vectores normalizados.
-
-    Con vectores normalizados, el producto escalar equivale a la similitud
-    del coseno: 1 = idénticos, cerca de 0 = nada que ver.
-    """
+     Con vectores normalizados, el producto escalar equivale a la similitud
+     del coseno: 1 = idénticos, cerca de 0 = nada que ver.
+     """
     vectores = np.array(list(cargar_modelo().embed(textos)), dtype="float32")
     normas = np.linalg.norm(vectores, axis=1, keepdims=True)
     normas[normas == 0] = 1
