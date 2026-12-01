@@ -1,0 +1,21 @@
+pregunta,fuente_esperada
+¿Hasta qué hora estáis disponibles por la tarde?,01_horario_atencion
+¿Abrís en festivos?,01_horario_atencion
+¿Cuántos días hábiles tarda la entrega?,02_plazos_y_costes_de_envio
+"Si compro por 60 euros, ¿pago envío?",02_plazos_y_costes_de_envio
+¿Hacéis envíos fuera de España?,03_envios_internacionales
+¿Dónde veo por dónde va mi paquete?,04_seguimiento_del_pedido
+"Me arrepentí de la compra y aún no ha salido, ¿puedo anularla?",05_cancelar_un_pedido
+Puse mal mi calle en el pedido,06_cambiar_la_direccion_de_envio
+¿De cuánto tiempo dispongo para devolver algo que no me gusta?,07_devoluciones
+Quiero cambiar una talla por otra,08_cambios_de_producto
+¿Puedo pagar con PayPal?,09_metodos_de_pago
+¿Me mandáis la factura al email?,10_facturas
+No recuerdo mi clave de acceso,11_cuenta_y_contrasena
+¿Quién puede ver mis datos personales?,12_datos_personales_y_privacidad
+La caja llegó aplastada y el producto está roto,13_incidencias_con_pedidos
+¿Estoy hablando con una máquina?,14_sobre_el_asistente_y_atencion_humana
+Quiero poner una reclamación,15_sugerencias_y_reclamaciones
+¿Cuál es la capital de Australia?,NINGUNA
+¿Tenéis tienda física en Valencia?,NINGUNA
+¿Qué descuento hay en el Black Friday?,NINGUNA

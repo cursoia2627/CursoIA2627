@@ -1,0 +1,187 @@
+[
+ {
+  "id_consulta": "s1",
+  "pregunta": "He olvidado mi contraseña",
+  "respuesta": "Usa la opción de recuperar contraseña en la pantalla de inicio de sesión: recibirás un enlace en el correo de tu cuenta. Por seguridad, nunca te pediremos tu contraseña por el chat."
+ },
+ {
+  "id_consulta": "s2",
+  "pregunta": "¿A partir de cuánto es gratis el envío?",
+  "respuesta": "El envío es gratuito para pedidos superiores a 50 euros. Por debajo de ese importe, el coste se muestra antes de confirmar la compra."
+ },
+ {
+  "id_consulta": "s3",
+  "pregunta": "¿Cómo hago una devolución?",
+  "respuesta": "Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+ },
+ {
+  "id_consulta": "s4",
+  "pregunta": "¿A qué hora puedo hablar con una persona?",
+  "respuesta": "Atendemos de lunes a viernes, de 9:00 a 18:00 (hora peninsular). Sábados, domingos y festivos nacionales no atendemos, pero puedes dejar tu consulta por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "id_consulta": "s5",
+  "pregunta": "¿Qué plazo de entrega tenéis?",
+  "respuesta": "El envío suele tardar entre 2 y 5 días laborables desde que el pedido sale del almacén; el plazo exacto depende del destino."
+ },
+ {
+  "id_consulta": "s6",
+  "pregunta": "Me ha fallado el pago con tarjeta",
+  "respuesta": "Comprueba los datos de la tarjeta o prueba con otro método de pago. Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta."
+ },
+ {
+  "id_consulta": "s7",
+  "pregunta": "El producto llegó defectuoso",
+  "respuesta": "Lamentamos el problema. Indícalo desde tu cuenta con una foto y el número de pedido: gestionaremos la devolución o el cambio sin coste para ti."
+ },
+ {
+  "id_consulta": "s8",
+  "pregunta": "¿Hasta cuándo puedo devolver mi compra?",
+  "respuesta": "Dispones de 30 días naturales desde la recepción del pedido para devolver un producto."
+ },
+ {
+  "id_consulta": "s9",
+  "pregunta": "Quiero cancelar mi pedido",
+  "respuesta": "Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "id_consulta": "s10",
+  "pregunta": "Quiero que borréis mis datos",
+  "respuesta": "Puedes modificar tus datos desde tu perfil y solicitar el acceso, la rectificación o la supresión escribiendo al equipo de atención. Tus consultas pueden ser procesadas por una IA de un proveedor externo y solo se envía la información necesaria."
+ },
+ {
+  "id_consulta": "s11",
+  "pregunta": "Me equivoqué de dirección en el pedido",
+  "respuesta": "Si ya confirmaste el pedido, avisa cuanto antes a una persona del equipo de atención. Si aún no ha salido del almacén intentaremos corregirla; si ya salió, no podemos garantizarlo."
+ },
+ {
+  "id_consulta": "s12",
+  "pregunta": "¿Tenéis envío gratuito?",
+  "respuesta": "El envío es gratuito para pedidos superiores a 50 euros. Por debajo de ese importe, el coste se muestra antes de confirmar la compra."
+ },
+ {
+  "id_consulta": "s13",
+  "pregunta": "No puedo pagar, ¿qué hago?",
+  "respuesta": "Comprueba los datos de la tarjeta o prueba con otro método de pago. Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta."
+ },
+ {
+  "id_consulta": "s14",
+  "pregunta": "¿Dónde descargo mi factura?",
+  "respuesta": "Puedes consultar y descargar tus facturas desde tu cuenta, en Mi Cuenta. Si prefieres recibirla por correo, solicítalo indicando el número de pedido."
+ },
+ {
+  "id_consulta": "s15",
+  "pregunta": "¿Cuántos días tengo para devolver un producto?",
+  "respuesta": "Dispones de 30 días naturales desde la recepción del pedido para devolver un producto."
+ },
+ {
+  "id_consulta": "s16",
+  "pregunta": "No puedo entrar en mi cuenta",
+  "respuesta": "Usa la opción de recuperar contraseña en la pantalla de inicio de sesión: recibirás un enlace en el correo de tu cuenta. Por seguridad, nunca te pediremos tu contraseña por el chat."
+ },
+ {
+  "id_consulta": "s17",
+  "pregunta": "¿Qué formas de pago aceptáis?",
+  "respuesta": "Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "id_consulta": "s18",
+  "pregunta": "¿Cuál es vuestro horario de atención?",
+  "respuesta": "Atendemos de lunes a viernes, de 9:00 a 18:00 (hora peninsular). Sábados, domingos y festivos nacionales no atendemos, pero puedes dejar tu consulta por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "id_consulta": "s19",
+  "pregunta": "¿Eres un robot?",
+  "respuesta": "Soy SofíaIA, el asistente virtual. Si necesitas a una persona, déjalo por escrito y te responderemos el siguiente día laborable (L–V, 9:00–18:00)."
+ },
+ {
+  "id_consulta": "s20",
+  "pregunta": "Mi pedido ha llegado roto",
+  "respuesta": "Lamentamos el problema. Indícalo desde tu cuenta con una foto y el número de pedido: gestionaremos la devolución o el cambio sin coste para ti."
+ },
+ {
+  "id_consulta": "s21",
+  "pregunta": "No sé dónde está mi paquete",
+  "respuesta": "Puedes consultar el estado de tu pedido desde tu cuenta, en el apartado Mis pedidos."
+ },
+ {
+  "id_consulta": "s22",
+  "pregunta": "¿Se puede pagar con Bizum?",
+  "respuesta": "Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "id_consulta": "s23",
+  "pregunta": "Quiero hablar con una persona",
+  "respuesta": "Soy SofíaIA, el asistente virtual. Si necesitas a una persona, déjalo por escrito y te responderemos el siguiente día laborable (L–V, 9:00–18:00)."
+ },
+ {
+  "id_consulta": "s24",
+  "pregunta": "¿Cómo cancelo un pedido?",
+  "respuesta": "Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "id_consulta": "s25",
+  "pregunta": "¿Cómo puedo seguir mi pedido?",
+  "respuesta": "Puedes consultar el estado de tu pedido desde tu cuenta, en el apartado Mis pedidos."
+ },
+ {
+  "id_consulta": "s26",
+  "pregunta": "Os sugiero añadir más métodos de pago",
+  "respuesta": "Gracias por tu sugerencia, la trasladamos al equipo. Puedes dejar tus sugerencias y reclamaciones por escrito en atención al cliente."
+ },
+ {
+  "id_consulta": "s27",
+  "pregunta": "¿Atendéis los sábados?",
+  "respuesta": "Atendemos de lunes a viernes, de 9:00 a 18:00 (hora peninsular). Sábados, domingos y festivos nacionales no atendemos, pero puedes dejar tu consulta por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "id_consulta": "s28",
+  "pregunta": "Sería genial poder pagar con Bizum",
+  "respuesta": "Gracias por tu sugerencia, la trasladamos al equipo. Puedes dejar tus sugerencias y reclamaciones por escrito en atención al cliente."
+ },
+ {
+  "id_consulta": "s29",
+  "pregunta": "¿En cuántos días me llega lo que compre?",
+  "respuesta": "El envío suele tardar entre 2 y 5 días laborables desde que el pedido sale del almacén; el plazo exacto depende del destino."
+ },
+ {
+  "id_consulta": "s30",
+  "pregunta": "Quiero devolver un artículo, ¿qué hago?",
+  "respuesta": "Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+ },
+ {
+  "id_consulta": "s31",
+  "pregunta": "Necesito la factura de mi pedido",
+  "respuesta": "Puedes consultar y descargar tus facturas desde tu cuenta, en Mi Cuenta. Si prefieres recibirla por correo, solicítalo indicando el número de pedido."
+ },
+ {
+  "id_consulta": "s32",
+  "pregunta": "¿Puedo anular una compra que acabo de hacer?",
+  "respuesta": "Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "id_consulta": "s33",
+  "pregunta": "¿Cuánto tarda en llegar mi pedido?",
+  "respuesta": "El envío suele tardar entre 2 y 5 días laborables desde que el pedido sale del almacén; el plazo exacto depende del destino."
+ },
+ {
+  "id_consulta": "s34",
+  "pregunta": "¿Puedo pagar con transferencia?",
+  "respuesta": "Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "id_consulta": "s35",
+  "pregunta": "¿Puedo cambiar la dirección de entrega?",
+  "respuesta": "Si ya confirmaste el pedido, avisa cuanto antes a una persona del equipo de atención. Si aún no ha salido del almacén intentaremos corregirla; si ya salió, no podemos garantizarlo."
+ },
+ {
+  "id_consulta": "s36",
+  "pregunta": "¿Dónde veo el estado de mi pedido?",
+  "respuesta": "Puedes consultar el estado de tu pedido desde tu cuenta, en el apartado Mis pedidos."
+ },
+ {
+  "id_consulta": "s37",
+  "pregunta": "¿Qué hacéis con mis datos personales?",
+  "respuesta": "Puedes modificar tus datos desde tu perfil y solicitar el acceso, la rectificación o la supresión escribiendo al equipo de atención. Tus consultas pueden ser procesadas por una IA de un proveedor externo y solo se envía la información necesaria."
+ }
+]
