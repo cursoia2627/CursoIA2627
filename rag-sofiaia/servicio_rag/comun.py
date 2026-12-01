@@ -14,7 +14,7 @@ os.environ["MKL_NUM_THREADS"] = "1"
 import numpy as np
 from fastembed import TextEmbedding
 
-MODELO = "intfloat/multilingual-e5-small"
+MODELO = "sentence-transformers/all-MiniLM-L6-v2"
 
 RUTA = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(RUTA, "modelo_cache")
