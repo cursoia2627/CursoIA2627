@@ -72,7 +72,7 @@ function createWorker({ pool, config, answer, database, logger = console }) {
       // El id sale de la fila de la consulta, no del texto del cliente.
       const [rag, pedidos] = await Promise.all([
         buscarContexto(job.Consulta, config),
-        contextoPedidos(job.id).catch(() => ""),
+        contextoPedidos(job.id).catch(() => null),
       ]);
 
       const resultado = await answer(job, history, catalogos, {
