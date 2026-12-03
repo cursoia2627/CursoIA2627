@@ -96,6 +96,22 @@ test("preserves draft after a failed submission", async () => {
   expect(container.querySelector("input").value).toBe("Nueva pregunta");
   expect(container.textContent).toContain("El borrador se conserva");
 });
+test("shows persisted RAG sources separately from the answer", async () => {
+  listConsultas.mockResolvedValue([
+    {
+      id_consulta: 4,
+      id: 1,
+      Consulta: "¿Cómo reclamo?",
+      Respuesta: "Describe lo ocurrido.",
+      fuentes: '["15_sugerencias_y_reclamaciones"]',
+      estado_respuesta: "respondida",
+    },
+  ]);
+  await choose("1");
+  expect(container.textContent).toContain("Fuentes");
+  expect(container.textContent).toContain("15_sugerencias_y_reclamaciones");
+});
+
 test("shows actual customer history counts without demonstration banners", async () => {
   listConsultas.mockResolvedValue([
     {

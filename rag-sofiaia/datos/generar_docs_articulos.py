@@ -1,6 +1,6 @@
 """Genera los documentos del catálogo a partir de la tabla de artículos.
 
-Crea un archivo conocimiento/catalogo_<categoria>.md por cada categoría, con una
+Crea un archivo ../../conocimiento/catalogo_<categoria>.md por cada categoría, con una
 sección '## Nombre del artículo' por artículo. Así build_index.py los indexa
 igual que el resto de documentos.
 
@@ -23,7 +23,7 @@ import unicodedata
 from collections import defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-DESTINO = os.path.join(AQUI, "..", "conocimiento")
+DESTINO = os.path.join(AQUI, "..", "..", "conocimiento")
 
 
 def leer_csv():

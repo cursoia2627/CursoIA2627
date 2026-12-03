@@ -1,7 +1,7 @@
 # RAG para SofíaIA (IA para Todos)
 
 Estructura
-- `conocimiento/`  15 documentos de empresa (ficticios: adaptar a la web real) + `catalogo_*.md` generados desde la tabla de artículos → Equipo 1
+- `../conocimiento/`  Documentación oficial redactada por el Equipo 1 y destino de los catálogos generados desde la tabla de artículos. Es la fuente predeterminada del índice RAG.
 - `datos/`         catálogo en CSV, generador de documentos, QA validadas y preguntas de prueba → Equipos 1 y 2
 - `servicio_rag/`  API FastAPI + generador del índice → Equipo 4
 - `evaluacion/`    script que puntúa el sistema con 20 preguntas (+ 8 del catálogo)
@@ -14,7 +14,7 @@ Orden rápido (detalle en la guía del curso)
    `pip install -r requirements.txt`
 4. `python build_index.py`  → crea artefacto.faiss, fragmentos.json y meta.json (1 vez; repetir si cambian los documentos)
 5. `set RAG_API_KEY=clave-de-prueba` (Windows) / `export RAG_API_KEY=...` y `uvicorn main:app --reload`
-6. `python ../evaluacion/evaluar.py http://localhost:8000 clave-de-prueba`
+6. `python ../evaluacion/evaluar.py http://localhost:8000 clave-de-prueba --umbral 0.36`
 7. Subir `servicio_rag/` a GitHub (con el artefacto, sin `modelo_cache/`) y desplegar en Render:
    Build `pip install -r requirements.txt && python -c "from comun import cargar_modelo; cargar_modelo()"`
    Start `uvicorn main:app --host 0.0.0.0 --port $PORT`   Variables: `RAG_API_KEY`, `RAG_UMBRAL`
@@ -22,7 +22,7 @@ Orden rápido (detalle en la guía del curso)
 
 Catálogo y pedidos
 - Los SQL y el código están en `../parche-web/` (ver `APLICAR.md`).
-- `python datos/generar_docs_articulos.py` crea `conocimiento/catalogo_*.md` desde `datos/articulos.csv`, o desde MySQL con
+- `python datos/generar_docs_articulos.py` crea `../conocimiento/catalogo_*.md` desde `datos/articulos.csv`, o desde MySQL con
   `--db --env RUTA/backend/.env` (necesita `pip install pymysql`). Después `python servicio_rag/build_index.py`.
   Para quitar el catálogo: borrar los `catalogo_*.md` y regenerar el índice.
 - Probar con `python evaluacion/evaluar.py URL CLAVE datos/preguntas_prueba_catalogo.csv`
@@ -31,4 +31,4 @@ Catálogo y pedidos
 Avisos
 - El modelo de embeddings es el mismo al generar y al consultar. Si lo cambias, regenera el índice.
 - No subas claves ni volcados con datos personales a GitHub.
-- El umbral 0.35 es un punto de partida: calibra con `evaluar.py`.
+- Las respuestas del chat y sus fuentes se basan exclusivamente en documentos oficiales. Las QA validadas pueden conservarse para evaluación, pero el endpoint `/buscar` no las devuelve ni las incorpora al contexto. El umbral calibrado localmente es 0.36; si Render define `RAG_UMBRAL`, poned el mismo valor. Se puede recalibrar con `evaluar.py URL CLAVE --umbral 0.36`.

@@ -5,8 +5,8 @@ los documentos):
 
     python build_index.py
 
-Lee:   ../conocimiento/*.md            (documentos de la empresa)
-       ../conocimiento/qa_validadas.json  (opcional: preguntas y respuestas buenas)
+Lee:   ../../conocimiento/*.md          (documentos oficiales de la empresa)
+       ../../conocimiento/qa_validadas.json (opcional: preguntas y respuestas buenas)
 Crea:  artefacto.faiss   índice vectorial
        fragmentos.json   textos y origen de cada fragmento
        meta.json         modelo usado y fecha (la API lo comprueba al arrancar)
@@ -75,7 +75,7 @@ def cargar_qa(ruta):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--conocimiento", default=os.path.join(RUTA, "..", "conocimiento"))
+    ap.add_argument("--conocimiento", default=os.path.join(RUTA, "..", "..", "conocimiento"))
     ap.add_argument("--salida", default=RUTA)
     args = ap.parse_args()
 

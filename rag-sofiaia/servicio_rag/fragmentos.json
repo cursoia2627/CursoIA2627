@@ -2,194 +2,206 @@
  {
   "fuente": "01_horario_atencion",
   "tipo": "documento",
-  "titulo": "Horario de atención al cliente · Horario",
-  "texto": "Horario de atención al cliente · Horario: Nuestro horario de atención al cliente es de lunes a viernes, de 9:00 a 18:00 (hora peninsular española). Los sábados, domingos y festivos nacionales no atendemos."
+  "titulo": "Horario de atención al cliente · Atención por parte del equipo",
+  "texto": "Horario de atención al cliente · Atención por parte del equipo: Nuestro equipo atiende de lunes a viernes, de 9:00 a 18:00, en horario peninsular español. No hay atención humana los sábados, domingos ni durante los festivos nacionales. Si nos escribes cuando el equipo está cerrado, tu solicitud quedará para el siguiente día laborable."
  },
  {
   "fuente": "01_horario_atencion",
   "tipo": "documento",
-  "titulo": "Horario de atención al cliente · Fuera de horario",
-  "texto": "Horario de atención al cliente · Fuera de horario: Puedes escribir a SofíaIA a cualquier hora: el asistente responde de inmediato a las dudas habituales. Si tu consulta necesita a una persona, déjala por escrito y te responderemos el siguiente día laborable."
+  "titulo": "Horario de atención al cliente · Consultas a cualquier hora",
+  "texto": "Horario de atención al cliente · Consultas a cualquier hora: Puedes preguntar a SofíaIA durante las 24 horas del día para resolver dudas habituales. Si el asunto necesita revisión de una persona, el asistente puede orientar la consulta hacia atención humana. La respuesta del equipo se realizará el siguiente día laborable."
  },
  {
   "fuente": "02_plazos_y_costes_de_envio",
   "tipo": "documento",
-  "titulo": "Plazos y costes de envío · Plazo de entrega",
-  "texto": "Plazos y costes de envío · Plazo de entrega: El envío suele tardar entre 2 y 5 días laborables desde que el pedido sale del almacén. El plazo exacto depende del destino."
+  "titulo": "Plazos y costes de envío · Cuándo llega un pedido",
+  "texto": "Plazos y costes de envío · Cuándo llega un pedido: El plazo habitual de transporte es de 2 a 5 días laborables desde que el pedido sale del almacén. Ese intervalo no comienza necesariamente el mismo día en que realizas la compra. La fecha de entrega concreta puede variar según el destino."
  },
  {
   "fuente": "02_plazos_y_costes_de_envio",
   "tipo": "documento",
-  "titulo": "Plazos y costes de envío · Coste del envío",
-  "texto": "Plazos y costes de envío · Coste del envío: Los gastos de envío dependen del destino y del importe del pedido. El envío es gratuito para pedidos superiores a 50 euros. Por debajo de ese importe, el coste se muestra antes de confirmar la compra."
+  "titulo": "Plazos y costes de envío · Cuánto cuesta el transporte",
+  "texto": "Plazos y costes de envío · Cuánto cuesta el transporte: El importe del envío varía según el lugar de entrega y el valor de la compra. Si el pedido supera los 50 euros, el envío es gratuito conforme a las condiciones generales indicadas. Para pedidos de menor importe, los gastos se muestran antes de confirmar la compra."
  },
  {
   "fuente": "03_envios_internacionales",
   "tipo": "documento",
-  "titulo": "Envíos internacionales · Países",
-  "texto": "Envíos internacionales · Países: Realizamos envíos a varios países de Europa, además de España. La lista de países disponibles aparece al introducir la dirección de envío durante la compra."
+  "titulo": "Envíos internacionales · Destinos disponibles",
+  "texto": "Envíos internacionales · Destinos disponibles: Además de España, la tienda contempla entregas en distintos países europeos. Para saber si se admite una dirección concreta, comprueba las opciones que aparezcan al introducir el país y la dirección durante el proceso de compra. No se puede garantizar un destino que no figure entre las opciones disponibles."
  },
  {
   "fuente": "03_envios_internacionales",
   "tipo": "documento",
-  "titulo": "Envíos internacionales · Plazos y costes",
-  "texto": "Envíos internacionales · Plazos y costes: Los envíos fuera de España tardan más que los nacionales y su coste depende del país de destino. El envío gratuito solo se aplica según las condiciones que se muestran al finalizar el pedido."
+  "titulo": "Envíos internacionales · Entrega y precio fuera de España",
+  "texto": "Envíos internacionales · Entrega y precio fuera de España: Los pedidos enviados a otros países pueden tardar más que los nacionales. El coste depende del país seleccionado y se consulta en las condiciones mostradas al finalizar la compra. No debes dar por hecho que la gratuidad del transporte nacional se aplica también al extranjero."
  },
  {
   "fuente": "04_seguimiento_del_pedido",
   "tipo": "documento",
-  "titulo": "Seguimiento del pedido · Cómo saber dónde está tu pedido",
-  "texto": "Seguimiento del pedido · Cómo saber dónde está tu pedido: Puedes consultar el estado del pedido desde tu cuenta, en el apartado Mis pedidos. Cuando el pedido sale del almacén, recibirás el número de seguimiento por correo electrónico."
+  "titulo": "Seguimiento del pedido · Ver el estado de una compra",
+  "texto": "Seguimiento del pedido · Ver el estado de una compra: Si has iniciado sesión, puedes entrar en Mis pedidos para consultar el estado registrado de tu compra. Los estados que pueden mostrarse son pendiente, preparando, enviado, entregado o cancelado. El estado que aparece en la cuenta es distinto de la ubicación física del paquete durante el reparto."
  },
  {
   "fuente": "04_seguimiento_del_pedido",
   "tipo": "documento",
-  "titulo": "Seguimiento del pedido · Qué puede hacer el asistente",
-  "texto": "Seguimiento del pedido · Qué puede hacer el asistente: SofíaIA no tiene acceso al estado individual de los pedidos: no puede decirte dónde está un paquete concreto. Para eso, usa tu cuenta o el número de seguimiento. Si algo no cuadra, indícaselo a una persona del equipo de atención."
+  "titulo": "Seguimiento del pedido · Qué información puede dar SofíaIA",
+  "texto": "Seguimiento del pedido · Qué información puede dar SofíaIA: Si está habilitada la integración de pedidos, SofíaIA puede explicar los datos registrados de los pedidos recientes del propio cliente. No debe afirmar que conoce la posición del transportista en tiempo real ni inventar un número de seguimiento. Si el cliente necesita una comprobación que no está disponible en la aplicación, debe recomendar atención humana."
  },
  {
   "fuente": "05_cancelar_un_pedido",
   "tipo": "documento",
-  "titulo": "Cancelar un pedido · Condición",
-  "texto": "Cancelar un pedido · Condición: Puedes cancelar el pedido antes de que sea enviado. Una vez que el paquete ha salido del almacén ya no se puede cancelar; en ese caso, puedes devolverlo cuando lo recibas."
+  "titulo": "Cancelar un pedido · Cuándo puedes anular la compra",
+  "texto": "Cancelar un pedido · Cuándo puedes anular la compra: Desde Mis pedidos, un cliente puede cancelar directamente una compra mientras su estado sea pendiente. Cuando el pedido figura como preparando, esa opción ya no está disponible para el cliente y es necesario consultar al equipo de atención. Un paquete enviado no puede cancelarse mediante ese botón; si llega al destinatario, se aplicarán las condiciones de devolución."
  },
  {
   "fuente": "05_cancelar_un_pedido",
   "tipo": "documento",
-  "titulo": "Cancelar un pedido · Cómo hacerlo",
-  "texto": "Cancelar un pedido · Cómo hacerlo: Entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, es que ya fue enviado. El reembolso se hace por el mismo método de pago que usaste."
+  "titulo": "Cancelar un pedido · Pasos para cancelar",
+  "texto": "Cancelar un pedido · Pasos para cancelar: Entra en tu cuenta, abre Mis pedidos y localiza la compra que quieres anular. Si aparece como pendiente, utiliza el botón Cancelar y comprueba que se haya actualizado su estado. Si el botón no está disponible, no supongas que el pedido ya se ha cancelado."
+ },
+ {
+  "fuente": "05_cancelar_un_pedido",
+  "tipo": "documento",
+  "titulo": "Cancelar un pedido · Devolución del dinero",
+  "texto": "Cancelar un pedido · Devolución del dinero: Las condiciones del ejercicio indican que los reembolsos se realizan por el mismo medio con el que se pagó. Cancelar un pedido no demuestra por sí solo que el dinero ya haya sido devuelto. Para comprobar un importe o la fecha de un reintegro, contacta con atención humana."
  },
  {
   "fuente": "06_cambiar_la_direccion_de_envio",
   "tipo": "documento",
-  "titulo": "Cambiar la dirección de envío · Antes de confirmar",
-  "texto": "Cambiar la dirección de envío · Antes de confirmar: Puedes modificar la dirección de envío antes de confirmar el pedido, directamente en el resumen de compra."
+  "titulo": "Cambiar la dirección de envío · Antes de finalizar la compra",
+  "texto": "Cambiar la dirección de envío · Antes de finalizar la compra: Revisa cuidadosamente los datos del destinatario antes de confirmar un pedido. Si la pantalla de compra permite editar la dirección, corrígela antes de completar la operación. Evitar errores en este paso facilita que la entrega llegue al lugar correcto."
  },
  {
   "fuente": "06_cambiar_la_direccion_de_envio",
   "tipo": "documento",
-  "titulo": "Cambiar la dirección de envío · Después de confirmar",
-  "texto": "Cambiar la dirección de envío · Después de confirmar: Si ya confirmaste el pedido y la dirección es incorrecta, avisa cuanto antes a una persona del equipo de atención. Si el pedido aún no ha salido del almacén, intentaremos corregirla; si ya salió, no podemos garantizarlo."
+  "titulo": "Cambiar la dirección de envío · Si el pedido ya está confirmado",
+  "texto": "Cambiar la dirección de envío · Si el pedido ya está confirmado: Cuando detectes una dirección incorrecta después de comprar, comunícalo cuanto antes al equipo de atención. Si el pedido sigue en el almacén, el equipo intentará gestionar la corrección. Una vez enviado, no es posible garantizar que el cambio llegue a tiempo."
  },
  {
   "fuente": "07_devoluciones",
   "tipo": "documento",
-  "titulo": "Devoluciones · Plazo",
-  "texto": "Devoluciones · Plazo: Dispones de 30 días naturales desde la recepción del pedido para devolver un producto."
+  "titulo": "Devoluciones · Tiempo disponible para devolver",
+  "texto": "Devoluciones · Tiempo disponible para devolver: El plazo previsto es de 30 días naturales, contados desde que recibes el pedido. Ten en cuenta la fecha de recepción y no solamente la fecha en la que realizaste la compra. Si necesitas devolver un artículo, solicita ayuda antes de que termine ese plazo."
  },
  {
   "fuente": "07_devoluciones",
   "tipo": "documento",
-  "titulo": "Devoluciones · Cómo solicitarla",
-  "texto": "Devoluciones · Cómo solicitarla: Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+  "titulo": "Devoluciones · Solicitar una devolución",
+  "texto": "Devoluciones · Solicitar una devolución: Localiza la compra en tu cuenta, dentro de Mis pedidos. Sigue las instrucciones de devolución que estén disponibles para esa compra; si no aparece esa opción, comunícate con el equipo de atención. El equipo te indicará cómo enviar el producto de vuelta."
  },
  {
   "fuente": "07_devoluciones",
   "tipo": "documento",
-  "titulo": "Devoluciones · Gastos de devolución",
-  "texto": "Devoluciones · Gastos de devolución: Quién paga el transporte depende del motivo de la devolución y de las condiciones de compra. Si el producto llegó defectuoso o no es el que pediste, los gastos corren por nuestra cuenta."
+  "titulo": "Devoluciones · Coste de la devolución",
+  "texto": "Devoluciones · Coste de la devolución: El pago del transporte de regreso depende del motivo de la devolución y de las condiciones de compra. Si has recibido un producto defectuoso o uno distinto del solicitado, la tienda asume ese gasto. Para otros motivos, hay que consultar las condiciones aplicables antes de enviar el paquete."
  },
  {
   "fuente": "08_cambios_de_producto",
   "tipo": "documento",
-  "titulo": "Cambios de producto · Cuándo se puede cambiar",
-  "texto": "Cambios de producto · Cuándo se puede cambiar: Puedes solicitar un cambio dentro del plazo establecido para las devoluciones: 30 días naturales desde la recepción."
+  "titulo": "Cambios de producto · Condiciones para pedir un cambio",
+  "texto": "Cambios de producto · Condiciones para pedir un cambio: Puedes solicitar el cambio de un artículo dentro del plazo previsto en la política de devoluciones. El producto que entregues para cambiar debe estar sin utilizar y conservar su embalaje. Si tienes dudas sobre las condiciones, consulta primero el apartado de devoluciones."
  },
  {
   "fuente": "08_cambios_de_producto",
   "tipo": "documento",
-  "titulo": "Cambios de producto · Cómo",
-  "texto": "Cambios de producto · Cómo: Solicítalo desde tu cuenta, en el apartado Mis pedidos. El producto debe estar sin usar y con su embalaje. Si el artículo nuevo cuesta más o menos, se ajusta la diferencia."
+  "titulo": "Cambios de producto · Cómo gestionar el cambio",
+  "texto": "Cambios de producto · Cómo gestionar el cambio: Busca el pedido desde tu cuenta, en Mis pedidos, y consulta las opciones disponibles para solicitar el cambio. Si no existe una opción directa, pide ayuda al equipo de atención. Cuando el artículo sustituto tenga un precio diferente, se ajustará la diferencia correspondiente."
  },
  {
   "fuente": "09_metodos_de_pago",
   "tipo": "documento",
-  "titulo": "Métodos de pago · Qué aceptamos",
-  "texto": "Métodos de pago · Qué aceptamos: Aceptamos tarjeta (Visa, Mastercard y otras tarjetas compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia de clientes."
+  "titulo": "Métodos de pago · Formas de pago contempladas",
+  "texto": "Métodos de pago · Formas de pago contempladas: La tienda contempla pagos con tarjeta compatible, incluidas Visa y Mastercard, así como transferencia bancaria y PayPal. Bizum no figura actualmente entre las opciones de pago aceptadas. Antes de completar la compra, revisa qué medios aparecen disponibles en la pantalla de pago."
  },
  {
   "fuente": "09_metodos_de_pago",
   "tipo": "documento",
-  "titulo": "Métodos de pago · Seguridad",
-  "texto": "Métodos de pago · Seguridad: Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta. Si un pago falla, comprueba los datos o prueba con otro método."
+  "titulo": "Métodos de pago · Protección al pagar y errores",
+  "texto": "Métodos de pago · Protección al pagar y errores: Los pagos utilizan sistemas seguros y no se guardan los datos completos de la tarjeta. Si se rechaza una operación, revisa que la información introducida sea correcta o intenta otro método admitido. Nunca facilites la contraseña ni los datos completos de tu tarjeta por el chat."
  },
  {
   "fuente": "10_facturas",
   "tipo": "documento",
-  "titulo": "Facturas · Dónde consultarlas",
-  "texto": "Facturas · Dónde consultarlas: Puedes consultar y descargar tus facturas desde tu cuenta, en el apartado Mi Cuenta."
+  "titulo": "Facturas · Obtener un justificante de compra",
+  "texto": "Facturas · Obtener un justificante de compra: La documentación de la tienda contempla la consulta y descarga de facturas desde Mi Cuenta. Busca primero las opciones de facturación asociadas a tu compra. Si esa función no aparece en tu perfil, solicita asistencia para obtener el documento."
  },
  {
   "fuente": "10_facturas",
   "tipo": "documento",
-  "titulo": "Facturas · Recibirla por correo",
-  "texto": "Facturas · Recibirla por correo: Si prefieres recibir la factura por correo electrónico, podemos enviártela a la dirección de tu cuenta. Solicítalo indicando el número de pedido."
+  "titulo": "Facturas · Solicitar la factura por correo",
+  "texto": "Facturas · Solicitar la factura por correo: Puedes pedir que se envíe la factura al correo asociado a tu cuenta. Para identificar la compra, proporciona al equipo de atención el número de pedido correspondiente. No es necesario compartir contraseñas ni datos bancarios para realizar esta solicitud."
  },
  {
   "fuente": "11_cuenta_y_contrasena",
   "tipo": "documento",
-  "titulo": "Cuenta y contraseña · Cambiar la contraseña",
-  "texto": "Cuenta y contraseña · Cambiar la contraseña: Puedes cambiar tu contraseña desde el apartado Mi Cuenta, en la sección de seguridad."
+  "titulo": "Cuenta y contraseña · Actualizar la clave de acceso",
+  "texto": "Cuenta y contraseña · Actualizar la clave de acceso: La cuenta contempla la posibilidad de modificar la contraseña desde su apartado de seguridad. Cuando tengas disponible esa opción en Mi Cuenta, utiliza el procedimiento indicado para establecer una nueva clave. Mantén tu contraseña en privado."
  },
  {
   "fuente": "11_cuenta_y_contrasena",
   "tipo": "documento",
-  "titulo": "Cuenta y contraseña · He olvidado la contraseña",
-  "texto": "Cuenta y contraseña · He olvidado la contraseña: En la pantalla de inicio de sesión, usa la opción de recuperar contraseña. Recibirás un enlace en el correo de tu cuenta. Por seguridad, nadie del equipo te pedirá nunca tu contraseña."
+  "titulo": "Cuenta y contraseña · Recuperar el acceso",
+  "texto": "Cuenta y contraseña · Recuperar el acceso: Si no recuerdas la contraseña, busca la opción de recuperación en la pantalla de inicio de sesión. El procedimiento previsto es recibir un enlace en la dirección de correo asociada a la cuenta. Nadie del equipo de atención debe pedirte que envíes tu contraseña por correo o por chat."
  },
  {
   "fuente": "12_datos_personales_y_privacidad",
   "tipo": "documento",
-  "titulo": "Datos personales y privacidad · Modificar tus datos",
-  "texto": "Datos personales y privacidad · Modificar tus datos: Puedes modificar tus datos personales (nombre, correo, teléfono, descripción) desde tu perfil de usuario."
+  "titulo": "Datos personales y privacidad · Corrección de la información de perfil",
+  "texto": "Datos personales y privacidad · Corrección de la información de perfil: Puedes revisar y modificar la información de tu perfil, como nombre, correo electrónico, teléfono y descripción. Comprueba los cambios antes de guardarlos, especialmente si afectan al modo de contactar contigo. No incluyas contraseñas en solicitudes de asistencia."
  },
  {
   "fuente": "12_datos_personales_y_privacidad",
   "tipo": "documento",
-  "titulo": "Datos personales y privacidad · Uso de inteligencia artificial",
-  "texto": "Datos personales y privacidad · Uso de inteligencia artificial: Tus consultas pueden ser procesadas por un sistema de inteligencia artificial de un proveedor externo. Solo se envía la información necesaria para responderte. Puedes pedir que una persona revise tu caso en cualquier momento."
+  "titulo": "Datos personales y privacidad · Consultas tratadas con inteligencia artificial",
+  "texto": "Datos personales y privacidad · Consultas tratadas con inteligencia artificial: Algunas preguntas pueden ser procesadas por un proveedor externo de inteligencia artificial para elaborar las respuestas. Se debe facilitar únicamente la información necesaria para atender la consulta. Si lo prefieres, puedes pedir que una persona revise tu caso."
  },
  {
   "fuente": "12_datos_personales_y_privacidad",
   "tipo": "documento",
-  "titulo": "Datos personales y privacidad · Tus derechos",
-  "texto": "Datos personales y privacidad · Tus derechos: Puedes solicitar el acceso, la rectificación o la supresión de tus datos escribiendo al equipo de atención."
+  "titulo": "Datos personales y privacidad · Solicitudes sobre tus datos",
+  "texto": "Datos personales y privacidad · Solicitudes sobre tus datos: Puedes solicitar acceso, rectificación o supresión de tus datos personales mediante el equipo de atención. Explica qué derecho deseas ejercer para que puedan revisar tu petición. No envíes por el chat información sensible innecesaria."
  },
  {
   "fuente": "13_incidencias_con_pedidos",
   "tipo": "documento",
-  "titulo": "Incidencias con pedidos · Retraso",
-  "texto": "Incidencias con pedidos · Retraso: Si tu pedido supera el plazo de entrega indicado (2 a 5 días laborables), comprueba el seguimiento en tu cuenta. Si lleva más de una semana de retraso, contacta con una persona del equipo de atención: tratamos estos casos con prioridad."
+  "titulo": "Incidencias con pedidos · Cuando la entrega se retrasa",
+  "texto": "Incidencias con pedidos · Cuando la entrega se retrasa: Si la compra tarda más de lo previsto, consulta primero el estado disponible en Mis pedidos. Si acumula más de una semana de retraso, informa al equipo de atención para que revise el caso con prioridad. Evita dar por confirmada una fecha de entrega que no figure en la información recibida."
  },
  {
   "fuente": "13_incidencias_con_pedidos",
   "tipo": "documento",
-  "titulo": "Incidencias con pedidos · Pedido incorrecto o dañado",
-  "texto": "Incidencias con pedidos · Pedido incorrecto o dañado: Si recibes un producto distinto al pedido, dañado o defectuoso, indícalo desde tu cuenta con una foto y el número de pedido. Gestionaremos la devolución o el cambio sin coste para ti."
+  "titulo": "Incidencias con pedidos · Producto dañado o equivocado",
+  "texto": "Incidencias con pedidos · Producto dañado o equivocado: Si el paquete contiene un producto diferente del comprado o el artículo ha llegado dañado, comunica la incidencia a atención al cliente. Indica el número de pedido y aporta una foto del problema. En estos casos, la tienda gestiona el cambio o la devolución sin cobrarte el transporte correspondiente."
  },
  {
   "fuente": "14_sobre_el_asistente_y_atencion_humana",
   "tipo": "documento",
-  "titulo": "Sobre el asistente y la atención humana · Qué es SofíaIA",
-  "texto": "Sobre el asistente y la atención humana · Qué es SofíaIA: SofíaIA es un asistente de inteligencia artificial. Responde dudas sobre horarios, envíos, pagos, devoluciones, facturas y tu cuenta. No tiene acceso al estado individual de los pedidos ni puede modificar pedidos o datos de pago."
+  "titulo": "Sobre SofíaIA y la atención humana · Qué hace SofíaIA",
+  "texto": "Sobre SofíaIA y la atención humana · Qué hace SofíaIA: SofíaIA es un asistente de inteligencia artificial que contesta preguntas habituales utilizando la información disponible de la tienda. Puede orientar sobre envíos, pagos, devoluciones, facturas y gestión de la cuenta. Si se activa la integración de pedidos, también puede explicar el estado registrado de los pedidos del cliente autenticado, pero no debe inventar información que no tenga."
  },
  {
   "fuente": "14_sobre_el_asistente_y_atencion_humana",
   "tipo": "documento",
-  "titulo": "Sobre el asistente y la atención humana · Hablar con una persona",
-  "texto": "Sobre el asistente y la atención humana · Hablar con una persona: Si SofíaIA no sabe responder, o prefieres hablar con una persona, pídelo y derivaremos tu consulta a un empleado del equipo de atención. Atendemos de lunes a viernes, de 9:00 a 18:00. Correo de atención: atencion@example.com (dirección ficticia de ejemplo)."
+  "titulo": "Sobre SofíaIA y la atención humana · Límites de su actuación",
+  "texto": "Sobre SofíaIA y la atención humana · Límites de su actuación: El asistente no puede garantizar la ubicación de un paquete en tiempo real ni alterar por su cuenta un pedido o un método de pago desde el chat. Si una petición requiere operaciones no disponibles para el asistente, debe orientar al cliente hacia la opción de la web o hacia atención humana. Nunca debe facilitar datos de otros clientes."
+ },
+ {
+  "fuente": "14_sobre_el_asistente_y_atencion_humana",
+  "tipo": "documento",
+  "titulo": "Sobre SofíaIA y la atención humana · Hablar con un empleado",
+  "texto": "Sobre SofíaIA y la atención humana · Hablar con un empleado: Puedes solicitar una persona cuando el asistente no resuelva tu duda o prefieras atención humana. El equipo te atenderá dentro del horario publicado de atención al cliente. Para el ejercicio se dispone del correo ficticio atencion@example.com, que no debe presentarse como un buzón real verificado."
  },
  {
   "fuente": "15_sugerencias_y_reclamaciones",
   "tipo": "documento",
-  "titulo": "Sugerencias y reclamaciones · Sugerencias",
-  "texto": "Sugerencias y reclamaciones · Sugerencias: Agradecemos tus ideas para mejorar el servicio, como nuevos métodos de pago o mejoras en la web. Las recogemos y las revisamos periódicamente."
+  "titulo": "Sugerencias y reclamaciones · Propuestas para mejorar el servicio",
+  "texto": "Sugerencias y reclamaciones · Propuestas para mejorar el servicio: La tienda recoge sugerencias sobre la experiencia de compra, las formas de pago y el funcionamiento de la página web. Si quieres proponer una mejora, explica qué cambiarías y por qué te resultaría útil. Las propuestas se revisan periódicamente, aunque eso no significa que todas vayan a implantarse."
  },
  {
   "fuente": "15_sugerencias_y_reclamaciones",
   "tipo": "documento",
-  "titulo": "Sugerencias y reclamaciones · Reclamaciones",
-  "texto": "Sugerencias y reclamaciones · Reclamaciones: Si no estás conforme con un pedido o con la atención recibida, descríbenos el problema con tu número de pedido. Una persona del equipo revisará tu caso y te responderá."
+  "titulo": "Sugerencias y reclamaciones · Presentar una reclamación",
+  "texto": "Sugerencias y reclamaciones · Presentar una reclamación: Si tienes una queja sobre una compra o la atención recibida, describe lo ocurrido para que el equipo pueda estudiarlo. Cuando la reclamación esté relacionada con un pedido, facilita su número para localizar el caso. Una persona del equipo revisará la solicitud y te responderá; evita incluir contraseñas o datos completos de pago."
  },
  {
   "fuente": "catalogo_accesorios",
@@ -310,5 +322,305 @@
   "tipo": "documento",
   "titulo": "Catálogo: Wearables · Pulsera de actividad Paso",
   "texto": "Catálogo: Wearables · Pulsera de actividad Paso: Pulsera de actividad con contador de pasos, sueño y pulso. Resistente al agua hasta 50 metros. Categoría: Wearables. Precio: 29,90 euros."
+ },
+ {
+  "fuente": "consulta_1",
+  "tipo": "conversacion",
+  "titulo": "¿Cuál es el horario de atención?",
+  "texto": "Pregunta frecuente: ¿Cuál es el horario de atención? Respuesta validada: Nuestro horario es de lunes a viernes de 9:00 a 18:00."
+ },
+ {
+  "fuente": "consulta_2",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo puedo cambiar mi contraseña?",
+  "texto": "Pregunta frecuente: ¿Cómo puedo cambiar mi contraseña? Respuesta validada: Puede cambiar su contraseña desde el apartado Mi Cuenta."
+ },
+ {
+  "fuente": "consulta_3",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo puedo realizar un pedido?",
+  "texto": "Pregunta frecuente: ¿Cómo puedo realizar un pedido? Respuesta validada: Puede realizar su pedido desde nuestra página web."
+ },
+ {
+  "fuente": "consulta_4",
+  "tipo": "conversacion",
+  "titulo": "¿Qué métodos de pago aceptan?",
+  "texto": "Pregunta frecuente: ¿Qué métodos de pago aceptan? Respuesta validada: Aceptamos tarjeta, transferencia bancaria y PayPal."
+ },
+ {
+  "fuente": "consulta_5",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo cancelar mi pedido?",
+  "texto": "Pregunta frecuente: ¿Puedo cancelar mi pedido? Respuesta validada: Sí, puede cancelar el pedido antes de que sea enviado."
+ },
+ {
+  "fuente": "consulta_6",
+  "tipo": "conversacion",
+  "titulo": "¿Cuánto tarda el envío?",
+  "texto": "Pregunta frecuente: ¿Cuánto tarda el envío? Respuesta validada: El envío suele tardar entre 2 y 5 días laborables."
+ },
+ {
+  "fuente": "consulta_7",
+  "tipo": "conversacion",
+  "titulo": "¿Realizan envíos internacionales?",
+  "texto": "Pregunta frecuente: ¿Realizan envíos internacionales? Respuesta validada: Sí, realizamos envíos a varios países de Europa."
+ },
+ {
+  "fuente": "consulta_9",
+  "tipo": "conversacion",
+  "titulo": "¿Dónde puedo consultar mi factura?",
+  "texto": "Pregunta frecuente: ¿Dónde puedo consultar mi factura? Respuesta validada: Puede consultar sus facturas desde el apartado Mi Cuenta."
+ },
+ {
+  "fuente": "consulta_10",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo recibir la factura por correo?",
+  "texto": "Pregunta frecuente: ¿Puedo recibir la factura por correo? Respuesta validada: Sí, podemos enviarle la factura a su correo electrónico."
+ },
+ {
+  "fuente": "consulta_11",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo puedo modificar mis datos personales?",
+  "texto": "Pregunta frecuente: ¿Cómo puedo modificar mis datos personales? Respuesta validada: Puede modificarlos desde su perfil de usuario."
+ },
+ {
+  "fuente": "consulta_12",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo cambiar mi dirección de envío?",
+  "texto": "Pregunta frecuente: ¿Puedo cambiar mi dirección de envío? Respuesta validada: Sí, puede modificarla antes de confirmar el pedido."
+ },
+ {
+  "fuente": "consulta_13",
+  "tipo": "conversacion",
+  "titulo": "¿Cuánto cuesta el envío?",
+  "texto": "Pregunta frecuente: ¿Cuánto cuesta el envío? Respuesta validada: Los gastos de envío dependen del destino y del importe del pedido."
+ },
+ {
+  "fuente": "consulta_14",
+  "tipo": "conversacion",
+  "titulo": "¿El envío es gratuito?",
+  "texto": "Pregunta frecuente: ¿El envío es gratuito? Respuesta validada: El envío es gratuito para pedidos superiores a 50 euros."
+ },
+ {
+  "fuente": "consulta_15",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo puedo hacer una devolución?",
+  "texto": "Pregunta frecuente: ¿Cómo puedo hacer una devolución? Respuesta validada: Debe solicitar la devolución desde su cuenta de cliente."
+ },
+ {
+  "fuente": "consulta_16",
+  "tipo": "conversacion",
+  "titulo": "¿Cuánto tiempo tengo para devolver un producto?",
+  "texto": "Pregunta frecuente: ¿Cuánto tiempo tengo para devolver un producto? Respuesta validada: Dispone de 30 días desde la recepción del pedido."
+ },
+ {
+  "fuente": "consulta_17",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo cambiar un producto?",
+  "texto": "Pregunta frecuente: ¿Puedo cambiar un producto? Respuesta validada: Sí, puede solicitar un cambio dentro del plazo establecido."
+ },
+ {
+  "fuente": "consulta_18",
+  "tipo": "conversacion",
+  "titulo": "¿Quién paga los gastos de devolución?",
+  "texto": "Pregunta frecuente: ¿Quién paga los gastos de devolución? Respuesta validada: Depende del motivo de la devolución y de las condiciones de compra."
+ },
+ {
+  "fuente": "consulta_19",
+  "tipo": "conversacion",
+  "titulo": "¿Dónde está mi pedido?",
+  "texto": "Pregunta frecuente: ¿Dónde está mi pedido? Respuesta validada: Puede consultar el estado del pedido desde su cuenta."
+ },
+ {
+  "fuente": "consulta_20",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo conocer el número de seguimiento?",
+  "texto": "Pregunta frecuente: ¿Puedo conocer el número de seguimiento? Respuesta validada: Sí, recibirá el número de seguimiento por correo electrónico."
+ },
+ {
+  "fuente": "consulta_21",
+  "tipo": "conversacion",
+  "titulo": "¿Qué tarjetas aceptan?",
+  "texto": "Pregunta frecuente: ¿Qué tarjetas aceptan? Respuesta validada: Aceptamos Visa, Mastercard y otras tarjetas compatibles."
+ },
+ {
+  "fuente": "consulta_22",
+  "tipo": "conversacion",
+  "titulo": "¿Es seguro pagar con tarjeta?",
+  "texto": "Pregunta frecuente: ¿Es seguro pagar con tarjeta? Respuesta validada: Sí, utilizamos sistemas de pago seguros."
+ },
+ {
+  "fuente": "consulta_23",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo pagar mediante PayPal?",
+  "texto": "Pregunta frecuente: ¿Puedo pagar mediante PayPal? Respuesta validada: Sí, PayPal está disponible como método de pago."
+ },
+ {
+  "fuente": "consulta_24",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo pagar mediante transferencia?",
+  "texto": "Pregunta frecuente: ¿Puedo pagar mediante transferencia? Respuesta validada: Sí, ofrecemos la opción de transferencia bancaria."
+ },
+ {
+  "fuente": "consulta_26",
+  "tipo": "conversacion",
+  "titulo": "¿A partir de cuánto es gratis el envío?",
+  "texto": "Pregunta frecuente: ¿A partir de cuánto es gratis el envío? Respuesta validada: El envío es gratuito para pedidos superiores a 50 euros. Por debajo de ese importe, el coste se muestra antes de confirmar la compra."
+ },
+ {
+  "fuente": "consulta_27",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo hago una devolución?",
+  "texto": "Pregunta frecuente: ¿Cómo hago una devolución? Respuesta validada: Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+ },
+ {
+  "fuente": "consulta_31",
+  "tipo": "conversacion",
+  "titulo": "Me ha fallado el pago con tarjeta",
+  "texto": "Pregunta frecuente: Me ha fallado el pago con tarjeta Respuesta validada: Comprueba los datos de la tarjeta o prueba con otro método de pago. Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta."
+ },
+ {
+  "fuente": "consulta_32",
+  "tipo": "conversacion",
+  "titulo": "El producto llegó defectuoso",
+  "texto": "Pregunta frecuente: El producto llegó defectuoso Respuesta validada: Lamentamos el problema. Indícalo desde tu cuenta con una foto y el número de pedido: gestionaremos la devolución o el cambio sin coste para ti."
+ },
+ {
+  "fuente": "consulta_33",
+  "tipo": "conversacion",
+  "titulo": "¿Hasta cuándo puedo devolver mi compra?",
+  "texto": "Pregunta frecuente: ¿Hasta cuándo puedo devolver mi compra? Respuesta validada: Dispones de 30 días naturales desde la recepción del pedido para devolver un producto."
+ },
+ {
+  "fuente": "consulta_36",
+  "tipo": "conversacion",
+  "titulo": "Me equivoqué de dirección en el pedido",
+  "texto": "Pregunta frecuente: Me equivoqué de dirección en el pedido Respuesta validada: Si ya confirmaste el pedido, avisa cuanto antes a una persona del equipo de atención. Si aún no ha salido del almacén intentaremos corregirla; si ya salió, no podemos garantizarlo."
+ },
+ {
+  "fuente": "consulta_39",
+  "tipo": "conversacion",
+  "titulo": "No puedo pagar, ¿qué hago?",
+  "texto": "Pregunta frecuente: No puedo pagar, ¿qué hago? Respuesta validada: Comprueba los datos de la tarjeta o prueba con otro método de pago. Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta."
+ },
+ {
+  "fuente": "consulta_40",
+  "tipo": "conversacion",
+  "titulo": "¿Dónde descargo mi factura?",
+  "texto": "Pregunta frecuente: ¿Dónde descargo mi factura? Respuesta validada: Puedes consultar y descargar tus facturas desde tu cuenta, en Mi Cuenta. Si prefieres recibirla por correo, solicítalo indicando el número de pedido."
+ },
+ {
+  "fuente": "consulta_44",
+  "tipo": "conversacion",
+  "titulo": "¿Qué formas de pago aceptáis?",
+  "texto": "Pregunta frecuente: ¿Qué formas de pago aceptáis? Respuesta validada: Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "fuente": "consulta_46",
+  "tipo": "conversacion",
+  "titulo": "¿Cuál es vuestro horario de atención?",
+  "texto": "Pregunta frecuente: ¿Cuál es vuestro horario de atención? Respuesta validada: Atendemos de lunes a viernes, de 9:00 a 18:00 (hora peninsular). Sábados, domingos y festivos nacionales no atendemos, pero puedes dejar tu consulta por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "fuente": "consulta_48",
+  "tipo": "conversacion",
+  "titulo": "¿Eres un robot?",
+  "texto": "Pregunta frecuente: ¿Eres un robot? Respuesta validada: Soy SofíaIA, el asistente virtual. Si necesitas a una persona, déjalo por escrito y te responderemos el siguiente día laborable (L–V, 9:00–18:00)."
+ },
+ {
+  "fuente": "consulta_49",
+  "tipo": "conversacion",
+  "titulo": "Mi pedido ha llegado roto",
+  "texto": "Pregunta frecuente: Mi pedido ha llegado roto Respuesta validada: Lamentamos el problema. Indícalo desde tu cuenta con una foto y el número de pedido: gestionaremos la devolución o el cambio sin coste para ti."
+ },
+ {
+  "fuente": "consulta_56",
+  "tipo": "conversacion",
+  "titulo": "Quiero hablar con una persona",
+  "texto": "Pregunta frecuente: Quiero hablar con una persona Respuesta validada: Soy SofíaIA, el asistente virtual. Si necesitas a una persona, déjalo por escrito y te responderemos el siguiente día laborable (L–V, 9:00–18:00)."
+ },
+ {
+  "fuente": "consulta_58",
+  "tipo": "conversacion",
+  "titulo": "¿Cómo cancelo un pedido?",
+  "texto": "Pregunta frecuente: ¿Cómo cancelo un pedido? Respuesta validada: Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "fuente": "consulta_60",
+  "tipo": "conversacion",
+  "titulo": "He olvidado mi contraseña",
+  "texto": "Pregunta frecuente: He olvidado mi contraseña Respuesta validada: Usa la opción de recuperar contraseña en la pantalla de inicio de sesión: recibirás un enlace en el correo de tu cuenta. Por seguridad, nunca te pediremos tu contraseña por el chat."
+ },
+ {
+  "fuente": "consulta_65",
+  "tipo": "conversacion",
+  "titulo": "Quiero que borréis mis datos",
+  "texto": "Pregunta frecuente: Quiero que borréis mis datos Respuesta validada: Puedes modificar tus datos desde tu perfil y solicitar el acceso, la rectificación o la supresión escribiendo al equipo de atención. Tus consultas pueden ser procesadas por una IA de un proveedor externo y solo se envía la información necesaria."
+ },
+ {
+  "fuente": "consulta_77",
+  "tipo": "conversacion",
+  "titulo": "Sería genial poder pagar con Bizum",
+  "texto": "Pregunta frecuente: Sería genial poder pagar con Bizum Respuesta validada: Gracias por tu sugerencia, la trasladamos al equipo. Puedes dejar tus sugerencias y reclamaciones por escrito en atención al cliente."
+ },
+ {
+  "fuente": "consulta_81",
+  "tipo": "conversacion",
+  "titulo": "¿A qué hora puedo hablar con una persona?",
+  "texto": "Pregunta frecuente: ¿A qué hora puedo hablar con una persona? Respuesta validada: Atendemos de lunes a viernes, de 9:00 a 18:00 (hora peninsular). Sábados, domingos y festivos nacionales no atendemos, pero puedes dejar tu consulta por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "fuente": "consulta_85",
+  "tipo": "conversacion",
+  "titulo": "No sé dónde está mi paquete",
+  "texto": "Pregunta frecuente: No sé dónde está mi paquete Respuesta validada: Puedes consultar el estado de tu pedido desde tu cuenta, en el apartado Mis pedidos."
+ },
+ {
+  "fuente": "consulta_89",
+  "tipo": "conversacion",
+  "titulo": "No puedo entrar en mi cuenta",
+  "texto": "Pregunta frecuente: No puedo entrar en mi cuenta Respuesta validada: Usa la opción de recuperar contraseña en la pantalla de inicio de sesión: recibirás un enlace en el correo de tu cuenta. Por seguridad, nunca te pediremos tu contraseña por el chat."
+ },
+ {
+  "fuente": "consulta_98",
+  "tipo": "conversacion",
+  "titulo": "¿Se puede pagar con Bizum?",
+  "texto": "Pregunta frecuente: ¿Se puede pagar con Bizum? Respuesta validada: Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "fuente": "consulta_102",
+  "tipo": "conversacion",
+  "titulo": "Quiero cancelar mi pedido",
+  "texto": "Pregunta frecuente: Quiero cancelar mi pedido Respuesta validada: Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "fuente": "consulta_109",
+  "tipo": "conversacion",
+  "titulo": "Necesito la factura de mi pedido",
+  "texto": "Pregunta frecuente: Necesito la factura de mi pedido Respuesta validada: Puedes consultar y descargar tus facturas desde tu cuenta, en Mi Cuenta. Si prefieres recibirla por correo, solicítalo indicando el número de pedido."
+ },
+ {
+  "fuente": "consulta_122",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo anular una compra que acabo de hacer?",
+  "texto": "Pregunta frecuente: ¿Puedo anular una compra que acabo de hacer? Respuesta validada: Puedes cancelar el pedido antes de que sea enviado: entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, ya fue enviado y puedes devolverlo cuando lo recibas. El reembolso se hace por el mismo método de pago."
+ },
+ {
+  "fuente": "consulta_127",
+  "tipo": "conversacion",
+  "titulo": "¿Puedo pagar con transferencia?",
+  "texto": "Pregunta frecuente: ¿Puedo pagar con transferencia? Respuesta validada: Aceptamos tarjeta (Visa, Mastercard y otras compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia."
+ },
+ {
+  "fuente": "consulta_136",
+  "tipo": "conversacion",
+  "titulo": "Quiero devolver un artículo, ¿qué hago?",
+  "texto": "Pregunta frecuente: Quiero devolver un artículo, ¿qué hago? Respuesta validada: Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+ },
+ {
+  "fuente": "consulta_139",
+  "tipo": "conversacion",
+  "titulo": "Os sugiero añadir más métodos de pago",
+  "texto": "Pregunta frecuente: Os sugiero añadir más métodos de pago Respuesta validada: Gracias por tu sugerencia, la trasladamos al equipo. Puedes dejar tus sugerencias y reclamaciones por escrito en atención al cliente."
  }
 ]

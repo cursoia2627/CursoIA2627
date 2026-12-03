@@ -22,6 +22,27 @@ const estados = {
   respondida: "Respondida",
   error: "Error al responder",
 };
+
+function Fuentes({ value }) {
+  let items = value;
+  if (typeof items === "string") {
+    try {
+      items = JSON.parse(items);
+    } catch {
+      items = [];
+    }
+  }
+  if (!Array.isArray(items)) return null;
+  const fuentes = [...new Set(items.filter((item) => typeof item === "string" && item.trim()))];
+  if (!fuentes.length) return null;
+
+  return (
+    <div className="chat-sources" aria-label="Fuentes consultadas">
+      <strong>Fuentes</strong>
+      <ul>{fuentes.map((fuente) => <li key={fuente}>{fuente}</li>)}</ul>
+    </div>
+  );
+}
 export default function ChatBot() {
   const [clientes, setClientes] = useState([]),
     [clienteId, setClienteId] = useState("");
@@ -341,6 +362,7 @@ export default function ChatBot() {
                 </span>
                 <div className="chat-answer">
                   <div className="bubble">{item.Respuesta}</div>
+                  <Fuentes value={item.fuentes ?? item.Fuentes} />
                   <button
                     type="button"
                     className="chat-secondary"

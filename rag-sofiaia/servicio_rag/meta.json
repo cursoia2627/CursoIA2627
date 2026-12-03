@@ -1,6 +1,6 @@
 {
  "modelo": "sentence-transformers/all-MiniLM-L6-v2",
  "dimension": 384,
- "fragmentos": 52,
- "generado": "2026-12-03T08:42:41+00:00"
+ "fragmentos": 104,
+ "generado": "2026-12-03T10:37:25+00:00"
 }

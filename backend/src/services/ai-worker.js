@@ -75,6 +75,7 @@ function createWorker({ pool, config, answer, database, logger = console }) {
         contextoPedidos(job.id).catch(() => null),
       ]);
 
+      const fuentes = [...new Set(rag.fuentes || [])].slice(0, 3);
       const resultado = await answer(job, history, catalogos, {
         contexto: rag.contexto,
         pedidos,
@@ -93,6 +94,7 @@ function createWorker({ pool, config, answer, database, logger = console }) {
       await connection.execute(
         `UPDATE atencion_cliente
         SET Respuesta = ?,
+            fuentes = ?,
             id_categoria = ?,
             id_urgencia = ?,
             estado_respuesta = 'respondida',
@@ -103,6 +105,7 @@ function createWorker({ pool, config, answer, database, logger = console }) {
           AND (Respuesta IS NULL OR Respuesta = '')`,
         [
           text,
+          JSON.stringify(fuentes),
           clasificacion.id_categoria,
           clasificacion.id_urgencia,
           job.id_consulta,

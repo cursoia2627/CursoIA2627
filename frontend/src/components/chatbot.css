@@ -126,6 +126,15 @@
 .customer-chat .chat-answer .bubble {
   max-width: 100%;
 }
+.customer-chat .chat-sources {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #59687c;
+}
+.customer-chat .chat-sources ul {
+  margin: 3px 0 0;
+  padding-left: 18px;
+}
 .customer-chat .chat-answer small,
 .customer-chat .chat-pending,
 .customer-chat .chat-footnote {
@@ -166,6 +175,7 @@
   outline: 3px solid #2874ed;
   outline-offset: 3px;
 }
+.dark .customer-chat .chat-sources,
 .dark .customer-chat .chat-query-meta,
 .dark .customer-chat .chat-pending,
 .dark .customer-chat .chat-answer small,
