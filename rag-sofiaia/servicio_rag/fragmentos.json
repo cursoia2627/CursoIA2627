@@ -1,0 +1,314 @@
+[
+ {
+  "fuente": "01_horario_atencion",
+  "tipo": "documento",
+  "titulo": "Horario de atención al cliente · Horario",
+  "texto": "Horario de atención al cliente · Horario: Nuestro horario de atención al cliente es de lunes a viernes, de 9:00 a 18:00 (hora peninsular española). Los sábados, domingos y festivos nacionales no atendemos."
+ },
+ {
+  "fuente": "01_horario_atencion",
+  "tipo": "documento",
+  "titulo": "Horario de atención al cliente · Fuera de horario",
+  "texto": "Horario de atención al cliente · Fuera de horario: Puedes escribir a SofíaIA a cualquier hora: el asistente responde de inmediato a las dudas habituales. Si tu consulta necesita a una persona, déjala por escrito y te responderemos el siguiente día laborable."
+ },
+ {
+  "fuente": "02_plazos_y_costes_de_envio",
+  "tipo": "documento",
+  "titulo": "Plazos y costes de envío · Plazo de entrega",
+  "texto": "Plazos y costes de envío · Plazo de entrega: El envío suele tardar entre 2 y 5 días laborables desde que el pedido sale del almacén. El plazo exacto depende del destino."
+ },
+ {
+  "fuente": "02_plazos_y_costes_de_envio",
+  "tipo": "documento",
+  "titulo": "Plazos y costes de envío · Coste del envío",
+  "texto": "Plazos y costes de envío · Coste del envío: Los gastos de envío dependen del destino y del importe del pedido. El envío es gratuito para pedidos superiores a 50 euros. Por debajo de ese importe, el coste se muestra antes de confirmar la compra."
+ },
+ {
+  "fuente": "03_envios_internacionales",
+  "tipo": "documento",
+  "titulo": "Envíos internacionales · Países",
+  "texto": "Envíos internacionales · Países: Realizamos envíos a varios países de Europa, además de España. La lista de países disponibles aparece al introducir la dirección de envío durante la compra."
+ },
+ {
+  "fuente": "03_envios_internacionales",
+  "tipo": "documento",
+  "titulo": "Envíos internacionales · Plazos y costes",
+  "texto": "Envíos internacionales · Plazos y costes: Los envíos fuera de España tardan más que los nacionales y su coste depende del país de destino. El envío gratuito solo se aplica según las condiciones que se muestran al finalizar el pedido."
+ },
+ {
+  "fuente": "04_seguimiento_del_pedido",
+  "tipo": "documento",
+  "titulo": "Seguimiento del pedido · Cómo saber dónde está tu pedido",
+  "texto": "Seguimiento del pedido · Cómo saber dónde está tu pedido: Puedes consultar el estado del pedido desde tu cuenta, en el apartado Mis pedidos. Cuando el pedido sale del almacén, recibirás el número de seguimiento por correo electrónico."
+ },
+ {
+  "fuente": "04_seguimiento_del_pedido",
+  "tipo": "documento",
+  "titulo": "Seguimiento del pedido · Qué puede hacer el asistente",
+  "texto": "Seguimiento del pedido · Qué puede hacer el asistente: SofíaIA no tiene acceso al estado individual de los pedidos: no puede decirte dónde está un paquete concreto. Para eso, usa tu cuenta o el número de seguimiento. Si algo no cuadra, indícaselo a una persona del equipo de atención."
+ },
+ {
+  "fuente": "05_cancelar_un_pedido",
+  "tipo": "documento",
+  "titulo": "Cancelar un pedido · Condición",
+  "texto": "Cancelar un pedido · Condición: Puedes cancelar el pedido antes de que sea enviado. Una vez que el paquete ha salido del almacén ya no se puede cancelar; en ese caso, puedes devolverlo cuando lo recibas."
+ },
+ {
+  "fuente": "05_cancelar_un_pedido",
+  "tipo": "documento",
+  "titulo": "Cancelar un pedido · Cómo hacerlo",
+  "texto": "Cancelar un pedido · Cómo hacerlo: Entra en tu cuenta, abre el pedido y pulsa Cancelar pedido. Si no aparece esa opción, es que ya fue enviado. El reembolso se hace por el mismo método de pago que usaste."
+ },
+ {
+  "fuente": "06_cambiar_la_direccion_de_envio",
+  "tipo": "documento",
+  "titulo": "Cambiar la dirección de envío · Antes de confirmar",
+  "texto": "Cambiar la dirección de envío · Antes de confirmar: Puedes modificar la dirección de envío antes de confirmar el pedido, directamente en el resumen de compra."
+ },
+ {
+  "fuente": "06_cambiar_la_direccion_de_envio",
+  "tipo": "documento",
+  "titulo": "Cambiar la dirección de envío · Después de confirmar",
+  "texto": "Cambiar la dirección de envío · Después de confirmar: Si ya confirmaste el pedido y la dirección es incorrecta, avisa cuanto antes a una persona del equipo de atención. Si el pedido aún no ha salido del almacén, intentaremos corregirla; si ya salió, no podemos garantizarlo."
+ },
+ {
+  "fuente": "07_devoluciones",
+  "tipo": "documento",
+  "titulo": "Devoluciones · Plazo",
+  "texto": "Devoluciones · Plazo: Dispones de 30 días naturales desde la recepción del pedido para devolver un producto."
+ },
+ {
+  "fuente": "07_devoluciones",
+  "tipo": "documento",
+  "titulo": "Devoluciones · Cómo solicitarla",
+  "texto": "Devoluciones · Cómo solicitarla: Debes solicitar la devolución desde tu cuenta de cliente, en el apartado Mis pedidos. Recibirás las instrucciones para el envío de vuelta."
+ },
+ {
+  "fuente": "07_devoluciones",
+  "tipo": "documento",
+  "titulo": "Devoluciones · Gastos de devolución",
+  "texto": "Devoluciones · Gastos de devolución: Quién paga el transporte depende del motivo de la devolución y de las condiciones de compra. Si el producto llegó defectuoso o no es el que pediste, los gastos corren por nuestra cuenta."
+ },
+ {
+  "fuente": "08_cambios_de_producto",
+  "tipo": "documento",
+  "titulo": "Cambios de producto · Cuándo se puede cambiar",
+  "texto": "Cambios de producto · Cuándo se puede cambiar: Puedes solicitar un cambio dentro del plazo establecido para las devoluciones: 30 días naturales desde la recepción."
+ },
+ {
+  "fuente": "08_cambios_de_producto",
+  "tipo": "documento",
+  "titulo": "Cambios de producto · Cómo",
+  "texto": "Cambios de producto · Cómo: Solicítalo desde tu cuenta, en el apartado Mis pedidos. El producto debe estar sin usar y con su embalaje. Si el artículo nuevo cuesta más o menos, se ajusta la diferencia."
+ },
+ {
+  "fuente": "09_metodos_de_pago",
+  "tipo": "documento",
+  "titulo": "Métodos de pago · Qué aceptamos",
+  "texto": "Métodos de pago · Qué aceptamos: Aceptamos tarjeta (Visa, Mastercard y otras tarjetas compatibles), transferencia bancaria y PayPal. Por ahora no aceptamos Bizum, aunque lo tenemos en cuenta como sugerencia de clientes."
+ },
+ {
+  "fuente": "09_metodos_de_pago",
+  "tipo": "documento",
+  "titulo": "Métodos de pago · Seguridad",
+  "texto": "Métodos de pago · Seguridad: Utilizamos sistemas de pago seguros y no guardamos los datos completos de tu tarjeta. Si un pago falla, comprueba los datos o prueba con otro método."
+ },
+ {
+  "fuente": "10_facturas",
+  "tipo": "documento",
+  "titulo": "Facturas · Dónde consultarlas",
+  "texto": "Facturas · Dónde consultarlas: Puedes consultar y descargar tus facturas desde tu cuenta, en el apartado Mi Cuenta."
+ },
+ {
+  "fuente": "10_facturas",
+  "tipo": "documento",
+  "titulo": "Facturas · Recibirla por correo",
+  "texto": "Facturas · Recibirla por correo: Si prefieres recibir la factura por correo electrónico, podemos enviártela a la dirección de tu cuenta. Solicítalo indicando el número de pedido."
+ },
+ {
+  "fuente": "11_cuenta_y_contrasena",
+  "tipo": "documento",
+  "titulo": "Cuenta y contraseña · Cambiar la contraseña",
+  "texto": "Cuenta y contraseña · Cambiar la contraseña: Puedes cambiar tu contraseña desde el apartado Mi Cuenta, en la sección de seguridad."
+ },
+ {
+  "fuente": "11_cuenta_y_contrasena",
+  "tipo": "documento",
+  "titulo": "Cuenta y contraseña · He olvidado la contraseña",
+  "texto": "Cuenta y contraseña · He olvidado la contraseña: En la pantalla de inicio de sesión, usa la opción de recuperar contraseña. Recibirás un enlace en el correo de tu cuenta. Por seguridad, nadie del equipo te pedirá nunca tu contraseña."
+ },
+ {
+  "fuente": "12_datos_personales_y_privacidad",
+  "tipo": "documento",
+  "titulo": "Datos personales y privacidad · Modificar tus datos",
+  "texto": "Datos personales y privacidad · Modificar tus datos: Puedes modificar tus datos personales (nombre, correo, teléfono, descripción) desde tu perfil de usuario."
+ },
+ {
+  "fuente": "12_datos_personales_y_privacidad",
+  "tipo": "documento",
+  "titulo": "Datos personales y privacidad · Uso de inteligencia artificial",
+  "texto": "Datos personales y privacidad · Uso de inteligencia artificial: Tus consultas pueden ser procesadas por un sistema de inteligencia artificial de un proveedor externo. Solo se envía la información necesaria para responderte. Puedes pedir que una persona revise tu caso en cualquier momento."
+ },
+ {
+  "fuente": "12_datos_personales_y_privacidad",
+  "tipo": "documento",
+  "titulo": "Datos personales y privacidad · Tus derechos",
+  "texto": "Datos personales y privacidad · Tus derechos: Puedes solicitar el acceso, la rectificación o la supresión de tus datos escribiendo al equipo de atención."
+ },
+ {
+  "fuente": "13_incidencias_con_pedidos",
+  "tipo": "documento",
+  "titulo": "Incidencias con pedidos · Retraso",
+  "texto": "Incidencias con pedidos · Retraso: Si tu pedido supera el plazo de entrega indicado (2 a 5 días laborables), comprueba el seguimiento en tu cuenta. Si lleva más de una semana de retraso, contacta con una persona del equipo de atención: tratamos estos casos con prioridad."
+ },
+ {
+  "fuente": "13_incidencias_con_pedidos",
+  "tipo": "documento",
+  "titulo": "Incidencias con pedidos · Pedido incorrecto o dañado",
+  "texto": "Incidencias con pedidos · Pedido incorrecto o dañado: Si recibes un producto distinto al pedido, dañado o defectuoso, indícalo desde tu cuenta con una foto y el número de pedido. Gestionaremos la devolución o el cambio sin coste para ti."
+ },
+ {
+  "fuente": "14_sobre_el_asistente_y_atencion_humana",
+  "tipo": "documento",
+  "titulo": "Sobre el asistente y la atención humana · Qué es SofíaIA",
+  "texto": "Sobre el asistente y la atención humana · Qué es SofíaIA: SofíaIA es un asistente de inteligencia artificial. Responde dudas sobre horarios, envíos, pagos, devoluciones, facturas y tu cuenta. No tiene acceso al estado individual de los pedidos ni puede modificar pedidos o datos de pago."
+ },
+ {
+  "fuente": "14_sobre_el_asistente_y_atencion_humana",
+  "tipo": "documento",
+  "titulo": "Sobre el asistente y la atención humana · Hablar con una persona",
+  "texto": "Sobre el asistente y la atención humana · Hablar con una persona: Si SofíaIA no sabe responder, o prefieres hablar con una persona, pídelo y derivaremos tu consulta a un empleado del equipo de atención. Atendemos de lunes a viernes, de 9:00 a 18:00. Correo de atención: atencion@example.com (dirección ficticia de ejemplo)."
+ },
+ {
+  "fuente": "15_sugerencias_y_reclamaciones",
+  "tipo": "documento",
+  "titulo": "Sugerencias y reclamaciones · Sugerencias",
+  "texto": "Sugerencias y reclamaciones · Sugerencias: Agradecemos tus ideas para mejorar el servicio, como nuevos métodos de pago o mejoras en la web. Las recogemos y las revisamos periódicamente."
+ },
+ {
+  "fuente": "15_sugerencias_y_reclamaciones",
+  "tipo": "documento",
+  "titulo": "Sugerencias y reclamaciones · Reclamaciones",
+  "texto": "Sugerencias y reclamaciones · Reclamaciones: Si no estás conforme con un pedido o con la atención recibida, descríbenos el problema con tu número de pedido. Una persona del equipo revisará tu caso y te responderá."
+ },
+ {
+  "fuente": "catalogo_accesorios",
+  "tipo": "documento",
+  "titulo": "Catálogo: Accesorios · Funda para portátil Escudo 15\"",
+  "texto": "Catálogo: Accesorios · Funda para portátil Escudo 15\": Funda acolchada para portátiles de hasta 15,6 pulgadas, con bolsillo exterior y cierre de cremallera. Categoría: Accesorios. Precio: 17,90 euros."
+ },
+ {
+  "fuente": "catalogo_accesorios",
+  "tipo": "documento",
+  "titulo": "Catálogo: Accesorios · Soporte para móvil Garra",
+  "texto": "Catálogo: Accesorios · Soporte para móvil Garra: Soporte de coche para móvil con agarre magnético y rotación de 360 grados. Categoría: Accesorios. Precio: 11,90 euros."
+ },
+ {
+  "fuente": "catalogo_accesorios",
+  "tipo": "documento",
+  "titulo": "Catálogo: Accesorios · Trípode flexible Tronco",
+  "texto": "Catálogo: Accesorios · Trípode flexible Tronco: Trípode flexible de 30 cm para móvil y cámara compacta, con patas articuladas y rótula. Categoría: Accesorios. Precio: 13,90 euros."
+ },
+ {
+  "fuente": "catalogo_audio",
+  "tipo": "documento",
+  "titulo": "Catálogo: Audio · Auriculares Bluetooth Aura",
+  "texto": "Catálogo: Audio · Auriculares Bluetooth Aura: Auriculares inalámbricos con cancelación de ruido y 30 horas de batería. Se conectan por Bluetooth 5.3 y se cargan por USB-C. Categoría: Audio. Precio: 59,90 euros."
+ },
+ {
+  "fuente": "catalogo_audio",
+  "tipo": "documento",
+  "titulo": "Catálogo: Audio · Auriculares con cable Pulse",
+  "texto": "Catálogo: Audio · Auriculares con cable Pulse: Auriculares de diadema con cable de 1,5 m y conector jack de 3,5 mm. Incluyen micrófono para llamadas. Categoría: Audio. Precio: 19,90 euros."
+ },
+ {
+  "fuente": "catalogo_audio",
+  "tipo": "documento",
+  "titulo": "Catálogo: Audio · Altavoz portátil Brisa",
+  "texto": "Catálogo: Audio · Altavoz portátil Brisa: Altavoz Bluetooth resistente al agua (IPX6) con 12 horas de autonomía. Ideal para exterior. Categoría: Audio. Precio: 39,90 euros."
+ },
+ {
+  "fuente": "catalogo_audio",
+  "tipo": "documento",
+  "titulo": "Catálogo: Audio · Barra de sonido Cima",
+  "texto": "Catálogo: Audio · Barra de sonido Cima: Barra de sonido de 2.1 canales con subwoofer inalámbrico. Se conecta al televisor por HDMI ARC u óptico. Categoría: Audio. Precio: 119,00 euros."
+ },
+ {
+  "fuente": "catalogo_cargadores",
+  "tipo": "documento",
+  "titulo": "Catálogo: Cargadores · Cargador rápido Volta 65W",
+  "texto": "Catálogo: Cargadores · Cargador rápido Volta 65W: Cargador de pared de 65 W con dos puertos USB-C y uno USB-A. Carga portátil y móvil a la vez. Categoría: Cargadores. Precio: 32,90 euros."
+ },
+ {
+  "fuente": "catalogo_cargadores",
+  "tipo": "documento",
+  "titulo": "Catálogo: Cargadores · Batería externa Reserva 20000",
+  "texto": "Catálogo: Cargadores · Batería externa Reserva 20000: Batería externa de 20 000 mAh con dos salidas USB y una entrada USB-C. Permite varias cargas de un móvil. Categoría: Cargadores. Precio: 27,90 euros."
+ },
+ {
+  "fuente": "catalogo_cargadores",
+  "tipo": "documento",
+  "titulo": "Catálogo: Cargadores · Cable USB-C Trenzado 2 m",
+  "texto": "Catálogo: Cargadores · Cable USB-C Trenzado 2 m: Cable USB-C a USB-C trenzado de 2 metros. Admite carga de hasta 100 W y datos a 480 Mbps. Categoría: Cargadores. Precio: 9,90 euros."
+ },
+ {
+  "fuente": "catalogo_hogar",
+  "tipo": "documento",
+  "titulo": "Catálogo: Hogar · Lámpara de escritorio Luma",
+  "texto": "Catálogo: Hogar · Lámpara de escritorio Luma: Lámpara LED de escritorio con tres tonos de luz y cinco niveles de intensidad. Incluye puerto USB de carga. Categoría: Hogar. Precio: 24,90 euros."
+ },
+ {
+  "fuente": "catalogo_hogar",
+  "tipo": "documento",
+  "titulo": "Catálogo: Hogar · Bombilla inteligente Chispa",
+  "texto": "Catálogo: Hogar · Bombilla inteligente Chispa: Bombilla LED WiFi regulable de 9 W y color RGB. Se controla desde el móvil y por voz. Categoría: Hogar. Precio: 12,90 euros."
+ },
+ {
+  "fuente": "catalogo_hogar",
+  "tipo": "documento",
+  "titulo": "Catálogo: Hogar · Enchufe inteligente Nexo",
+  "texto": "Catálogo: Hogar · Enchufe inteligente Nexo: Enchufe WiFi con medición de consumo y programación horaria. Soporta hasta 3680 W. Categoría: Hogar. Precio: 15,90 euros."
+ },
+ {
+  "fuente": "catalogo_hogar",
+  "tipo": "documento",
+  "titulo": "Catálogo: Hogar · Robot aspirador Mota",
+  "texto": "Catálogo: Hogar · Robot aspirador Mota: Robot aspirador con mapa de la vivienda y depósito de 400 ml. Autonomía de 120 minutos. Categoría: Hogar. Precio: 189,00 euros."
+ },
+ {
+  "fuente": "catalogo_informatica",
+  "tipo": "documento",
+  "titulo": "Catálogo: Informática · Teclado mecánico Rodar",
+  "texto": "Catálogo: Informática · Teclado mecánico Rodar: Teclado mecánico con interruptores silenciosos, distribución española y retroiluminación blanca. Categoría: Informática. Precio: 64,90 euros."
+ },
+ {
+  "fuente": "catalogo_informatica",
+  "tipo": "documento",
+  "titulo": "Catálogo: Informática · Ratón inalámbrico Senda",
+  "texto": "Catálogo: Informática · Ratón inalámbrico Senda: Ratón ergonómico inalámbrico de 1600 ppp. Funciona con una pila AA, que dura hasta 12 meses. Categoría: Informática. Precio: 14,90 euros."
+ },
+ {
+  "fuente": "catalogo_informatica",
+  "tipo": "documento",
+  "titulo": "Catálogo: Informática · Webcam Visión HD",
+  "texto": "Catálogo: Informática · Webcam Visión HD: Webcam Full HD 1080p con micrófono integrado y tapa de privacidad. Conexión USB, sin controladores. Categoría: Informática. Precio: 34,90 euros."
+ },
+ {
+  "fuente": "catalogo_informatica",
+  "tipo": "documento",
+  "titulo": "Catálogo: Informática · Hub USB-C Nodo",
+  "texto": "Catálogo: Informática · Hub USB-C Nodo: Hub USB-C de 6 puertos: HDMI 4K, 3 USB-A, lector de tarjetas SD y carga de paso de 100 W. Categoría: Informática. Precio: 29,90 euros."
+ },
+ {
+  "fuente": "catalogo_wearables",
+  "tipo": "documento",
+  "titulo": "Catálogo: Wearables · Smartwatch Tempo",
+  "texto": "Catálogo: Wearables · Smartwatch Tempo: Reloj inteligente con pantalla AMOLED, GPS y medición de pulso. Batería de hasta 7 días. Categoría: Wearables. Precio: 79,90 euros."
+ },
+ {
+  "fuente": "catalogo_wearables",
+  "tipo": "documento",
+  "titulo": "Catálogo: Wearables · Pulsera de actividad Paso",
+  "texto": "Catálogo: Wearables · Pulsera de actividad Paso: Pulsera de actividad con contador de pasos, sueño y pulso. Resistente al agua hasta 50 metros. Categoría: Wearables. Precio: 29,90 euros."
+ }
+]
