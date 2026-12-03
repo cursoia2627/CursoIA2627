@@ -76,6 +76,14 @@ function createWorker({ pool, config, answer, database, logger = console }) {
       ]);
 
       const fuentes = [...new Set(rag.fuentes || [])].slice(0, 3);
+      if (typeof logger.info === "function") {
+        logger.info("Resultado de recuperación RAG.", {
+          consultaId: job.id_consulta,
+          estado: rag.diagnostico?.estado || "sin_diagnostico",
+          cantidadFuentes: fuentes.length,
+          fuentes,
+        });
+      }
       const resultado = await answer(job, history, catalogos, {
         contexto: rag.contexto,
         pedidos,
@@ -91,7 +99,7 @@ function createWorker({ pool, config, answer, database, logger = console }) {
 
 
 
-      await connection.execute(
+      const [guardado] = await connection.execute(
         `UPDATE atencion_cliente
         SET Respuesta = ?,
             fuentes = ?,
@@ -112,6 +120,13 @@ function createWorker({ pool, config, answer, database, logger = console }) {
           job.Consulta
         ]
       );
+      if (typeof logger.info === "function") {
+        logger.info("Resultado de respuesta guardada.", {
+          consultaId: job.id_consulta,
+          cantidadFuentes: fuentes.length,
+          persistida: guardado.affectedRows === 1,
+        });
+      }
 
 
 

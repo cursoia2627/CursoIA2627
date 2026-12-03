@@ -4,8 +4,13 @@
 // sigue respondiendo como antes (con el documento AI_KNOWLEDGE_FILE, si existe).
 
 async function buscarContexto(pregunta, config, { fetchImpl = globalThis.fetch } = {}) {
-  const vacio = { hayContexto: false, contexto: "", fuentes: [] };
-  if (!config.ragUrl) return vacio;
+  const vacio = (estado, detalle = {}) => ({
+    hayContexto: false,
+    contexto: "",
+    fuentes: [],
+    diagnostico: { estado, ...detalle },
+  });
+  if (!config.ragUrl) return vacio("url_no_configurada");
   try {
     const r = await fetchImpl(`${config.ragUrl}/buscar`, {
       method: "POST",
@@ -13,16 +18,20 @@ async function buscarContexto(pregunta, config, { fetchImpl = globalThis.fetch }
       body: JSON.stringify({ pregunta: String(pregunta).slice(0, 500), k: 3 }),
       signal: AbortSignal.timeout(config.ragTimeoutMs),
     });
-    if (!r.ok) return vacio;
+    if (!r.ok) return vacio("http_error", { status: r.status });
     const data = await r.json();
-    if (!data.hay_contexto || !Array.isArray(data.fragmentos)) return vacio;
+    if (!Array.isArray(data.fragmentos)) return vacio("respuesta_invalida");
+    if (!data.hay_contexto) return vacio("sin_contexto");
     const documentos = data.fragmentos.filter(
       (fragmento) =>
         fragmento?.tipo === "documento" &&
         typeof fragmento.fuente === "string" &&
         typeof fragmento.texto === "string",
     );
-    if (!documentos.length) return vacio;
+    if (!documentos.length) {
+      const tipos = [...new Set(data.fragmentos.map((item) => item?.tipo || "sin_tipo"))];
+      return vacio("sin_documentos_oficiales", { tipos });
+    }
     const contexto = documentos
       .map((fragmento) => `[${fragmento.fuente}] ${fragmento.texto}`)
       .join("\n\n");
@@ -30,10 +39,15 @@ async function buscarContexto(pregunta, config, { fetchImpl = globalThis.fetch }
       hayContexto: true,
       contexto: contexto.slice(0, 6000),
       fuentes: [...new Set(documentos.map((fragmento) => fragmento.fuente))].slice(0, 3),
+      diagnostico: { estado: "ok", fragmentos: documentos.length },
     };
-  } catch {
+  } catch (error) {
     // No se registran la pregunta ni la respuesta; solo se continúa sin contexto.
-    return vacio;
+    const estado =
+      error?.name === "TimeoutError" || error?.name === "AbortError"
+        ? "timeout"
+        : "error_red";
+    return vacio(estado);
   }
 }
 
