@@ -1,17 +1,20 @@
 const pool = require("../db/pool");
 const { hashPassword } = require("./password.service");
 const fields =
-  "id_cliente,nombre,apellido,email,telefono,descripcion,TO_BASE64(imagen) AS imagen,`Rol`";
-async function list({ limit, offset }, user) {
+  "id_cliente,nombre,apellido,email,telefono,descripcion,TO_BASE64(imagen) AS imagen,`Rol`,idioma_pref";
+async function list({ limit, offset, idioma }, user) {
   if (user.Rol !== "Administrador") {
     const item = await get(user.id_cliente);
-    return { items: item ? [item] : [], total: item ? 1 : 0, limit, offset };
+    const coincide = !idioma || idioma === "todos" || item?.idioma_pref === idioma;
+    return { items: item && coincide ? [item] : [], total: item && coincide ? 1 : 0, limit, offset };
   }
+  const where = idioma && idioma !== "todos" ? " WHERE idioma_pref=?" : "";
+  const filtro = idioma && idioma !== "todos" ? [idioma] : [];
   const [items] = await pool.query(
-    "SELECT " + fields + " FROM clientes ORDER BY id_cliente LIMIT ? OFFSET ?",
-    [limit, offset],
+    "SELECT " + fields + " FROM clientes" + where + " ORDER BY id_cliente LIMIT ? OFFSET ?",
+    [...filtro, limit, offset],
   );
-  const [count] = await pool.query("SELECT COUNT(*) total FROM clientes");
+  const [count] = await pool.query("SELECT COUNT(*) total FROM clientes" + where, filtro);
   return { items, total: count[0].total, limit, offset };
 }
 async function get(id, user) {
@@ -63,8 +66,14 @@ async function update(id, c, user) {
   );
   return r.affectedRows ? get(id, user) : null;
 }
+async function setIdioma(id, idioma, user) {
+  const propio = user.Rol === "Administrador" ? "" : " AND id_cliente=?";
+  const valores = propio ? [idioma, id, user.id_cliente] : [idioma, id];
+  await pool.query("UPDATE clientes SET idioma_pref=? WHERE id_cliente=?" + propio, valores);
+  return get(id, user);
+}
 async function remove(id) {
   const [r] = await pool.query("DELETE FROM clientes WHERE id_cliente=?", [id]);
   return r.affectedRows > 0;
 }
-module.exports = { list, get, create, update, remove };
+module.exports = { list, get, create, update, setIdioma, remove };

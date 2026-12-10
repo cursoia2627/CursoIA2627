@@ -2,6 +2,7 @@ const service = require("../services/cliente.service");
 const {
   clienteBody,
   clienteListQuery,
+  idiomaBody,
 } = require("../validators/cliente.validator");
 const { id } = require("../validators/consulta.validator");
 const { AppError } = require("../middleware/error-handler");
@@ -46,9 +47,18 @@ async function update(req, res) {
   if (!x) throw new AppError(404, "Cliente no encontrado.", "NOT_FOUND");
   res.json({ data: frontendCliente(x) });
 }
+async function setIdioma(req, res) {
+  const x = await service.setIdioma(
+    parse(id, req.params.id),
+    parse(idiomaBody, req.body).idioma,
+    req.user,
+  );
+  if (!x) throw new AppError(404, "Cliente no encontrado.", "NOT_FOUND");
+  res.json({ data: frontendCliente(x) });
+}
 async function remove(req, res) {
   if (!(await service.remove(parse(id, req.params.id))))
     throw new AppError(404, "Cliente no encontrado.", "NOT_FOUND");
   res.status(204).end();
 }
-module.exports = { list, get, create, update, remove };
+module.exports = { list, get, create, update, setIdioma, remove };

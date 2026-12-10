@@ -11,6 +11,7 @@ function createToken(u, jti) {
       JSON.stringify({
         sub: String(u.id_cliente),
         role: u.Rol,
+        idioma_pref: u.idioma_pref || "es",
         jti,
         iat: now,
         exp: now + lifetimeSeconds,
@@ -57,7 +58,7 @@ async function openSession(t) {
   const p = verifyToken(t);
   if (!p) return null;
   const [r] = await pool.query(
-    "SELECT s.jti,s.id_cliente,s.expires_at,c.nombre,c.apellido,c.email,c.Rol FROM login_sessions s JOIN clientes c ON c.id_cliente=s.id_cliente WHERE s.jti=? AND s.id_cliente=? AND s.expires_at>UTC_TIMESTAMP() LIMIT 1",
+    "SELECT s.jti,s.id_cliente,s.expires_at,c.nombre,c.apellido,c.email,c.Rol,c.idioma_pref FROM login_sessions s JOIN clientes c ON c.id_cliente=s.id_cliente WHERE s.jti=? AND s.id_cliente=? AND s.expires_at>UTC_TIMESTAMP() LIMIT 1",
     [p.jti, p.sub],
   );
   const x = r[0];
@@ -70,6 +71,7 @@ async function openSession(t) {
           apellido: x.apellido,
           email: x.email,
           Rol: x.Rol,
+          idioma_pref: x.idioma_pref || "es",
         },
       }
     : null;

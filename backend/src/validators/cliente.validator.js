@@ -1,4 +1,5 @@
 const { z } = require("zod");
+const { IDIOMAS } = require("../i18n/idiomas");
 
 const clienteBody = z
   .object({
@@ -49,9 +50,11 @@ const clienteBody = z
       imagen: value.imagen ?? null,
     };
   });
+const idiomaBody = z.object({ idioma: z.enum(IDIOMAS) }).strict();
 const clienteListQuery = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(20),
   offset: z.coerce.number().int().min(0).default(0),
+  idioma: z.enum([...IDIOMAS, "todos"]).optional(),
 });
 
-module.exports = { clienteBody, clienteListQuery };
+module.exports = { clienteBody, clienteListQuery, idiomaBody };

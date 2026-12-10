@@ -15,7 +15,7 @@ async function findUser(identifier) {
   const value = String(identifier || "").trim();
   if (value.includes("@")) {
     const [rows] = await pool.query(
-      "SELECT id_cliente,nombre,apellido,email,Rol,password_hash FROM clientes WHERE LOWER(email)=LOWER(?) LIMIT 2",
+      "SELECT id_cliente,nombre,apellido,email,Rol,password_hash,idioma_pref FROM clientes WHERE LOWER(email)=LOWER(?) LIMIT 2",
       [value],
     );
     return rows.length === 1 ? rows[0] : null;
@@ -27,7 +27,7 @@ async function findUser(identifier) {
   );
   if (matches.length !== 1) return null;
   const [rows] = await pool.query(
-    "SELECT id_cliente,nombre,apellido,email,Rol,password_hash FROM clientes WHERE id_cliente=? LIMIT 1",
+    "SELECT id_cliente,nombre,apellido,email,Rol,password_hash,idioma_pref FROM clientes WHERE id_cliente=? LIMIT 1",
     [matches[0].id_cliente],
   );
   return rows[0] || null;

@@ -97,6 +97,7 @@ async function initializeDatabase() {
     "VARCHAR(30) NOT NULL DEFAULT 'image/jpeg'",
   );
   await ensureColumn("clientes", "password_hash", "VARCHAR(255) DEFAULT NULL");
+  await ensureColumn("clientes", "idioma_pref", "ENUM('es','fr','en') NOT NULL DEFAULT 'es'");
   await pool.query(
     "UPDATE clientes SET Rol=CASE WHEN id_cliente IN (6,10,11) THEN 'Administrador' ELSE 'Cliente' END",
   );
@@ -104,6 +105,7 @@ async function initializeDatabase() {
     "CREATE TABLE IF NOT EXISTS atencion_cliente (id_consulta INT NOT NULL AUTO_INCREMENT PRIMARY KEY,id INT NOT NULL,Consulta TEXT NOT NULL,Respuesta TEXT DEFAULT NULL,fuentes TEXT DEFAULT NULL,estado_respuesta ENUM('pendiente','procesando','respondida','error') NOT NULL DEFAULT 'pendiente',fecha_creacion TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,fecha_respuesta TIMESTAMP NULL DEFAULT NULL,id_categoria INT NULL,id_urgencia INT NULL,valoracion TINYINT NULL,KEY idx_consulta_id(id),KEY idx_consulta_estado(estado_respuesta),CONSTRAINT fk_atencion_cliente_cliente FOREIGN KEY(id) REFERENCES clientes(id_cliente) ON DELETE CASCADE ON UPDATE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci",
   );
   await ensureColumn("atencion_cliente", "fuentes", "TEXT DEFAULT NULL");
+  await ensureColumn("atencion_cliente", "idioma", "ENUM('es','fr','en') NOT NULL DEFAULT 'es'");
   await pool.query(
     "CREATE TABLE IF NOT EXISTS categoria(id_categoria INT NOT NULL PRIMARY KEY,nombre VARCHAR(80) NOT NULL UNIQUE) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci",
   );
@@ -175,6 +177,7 @@ async function initializeDatabase() {
   await pool.query(
     "CREATE TABLE IF NOT EXISTS recomendaciones(id_recomendacion INT NOT NULL AUTO_INCREMENT PRIMARY KEY,id_categoria INT NULL,titulo VARCHAR(160) NOT NULL,descripcion TEXT NOT NULL,fecha_creacion TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,KEY idx_recomendaciones_categoria(id_categoria),CONSTRAINT fk_recomendaciones_categoria FOREIGN KEY(id_categoria) REFERENCES categoria(id_categoria) ON DELETE SET NULL ON UPDATE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci",
   );
+  await ensureColumn("recomendaciones", "idioma", "ENUM('es','fr','en') NOT NULL DEFAULT 'es'");
   await pool.query(
     "CREATE TABLE IF NOT EXISTS login_sessions(jti CHAR(36) NOT NULL PRIMARY KEY,id_cliente INT NOT NULL,expires_at DATETIME NOT NULL,created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,KEY idx_login_sessions_expiration(expires_at),CONSTRAINT fk_login_session_cliente FOREIGN KEY(id_cliente) REFERENCES clientes(id_cliente) ON DELETE CASCADE ON UPDATE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci",
   );
@@ -191,10 +194,10 @@ async function initializeDatabase() {
   // Distingue consultas reales de las sintéticas (datos de prueba para el RAG)
   await ensureColumn("atencion_cliente", "origen", "ENUM('real','sintetico') NOT NULL DEFAULT 'real'");
   await pool.query(
-    "CREATE OR REPLACE VIEW conversaciones_categoria AS SELECT a.id_consulta,a.id,a.Consulta,a.Respuesta,a.fuentes,a.estado_respuesta,a.fecha_creacion,a.fecha_respuesta,a.valoracion,a.id_categoria,cat.nombre categoria,a.id_urgencia,urg.nombre urgencia,c.nombre nombre,c.apellido apellido,c.email email FROM atencion_cliente a JOIN clientes c ON c.id_cliente=a.id JOIN categoria cat ON cat.id_categoria=a.id_categoria JOIN urgencia urg ON urg.id_urgencia=a.id_urgencia",
+    "CREATE OR REPLACE VIEW conversaciones_categoria AS SELECT a.id_consulta,a.id,a.Consulta,a.Respuesta,a.fuentes,a.estado_respuesta,a.fecha_creacion,a.fecha_respuesta,a.valoracion,a.idioma,a.id_categoria,cat.nombre categoria,a.id_urgencia,urg.nombre urgencia,c.nombre nombre,c.apellido apellido,c.email email FROM atencion_cliente a JOIN clientes c ON c.id_cliente=a.id JOIN categoria cat ON cat.id_categoria=a.id_categoria JOIN urgencia urg ON urg.id_urgencia=a.id_urgencia",
   );
   await pool.query(
-    "CREATE OR REPLACE VIEW conversaciones_urgencia AS SELECT a.id_consulta,a.id,a.Consulta,a.Respuesta,a.fuentes,a.estado_respuesta,a.fecha_creacion,a.fecha_respuesta,a.valoracion,a.id_categoria,cat.nombre categoria,a.id_urgencia,urg.nombre urgencia,c.nombre nombre,c.apellido apellido,c.email email FROM atencion_cliente a JOIN clientes c ON c.id_cliente=a.id JOIN categoria cat ON cat.id_categoria=a.id_categoria JOIN urgencia urg ON urg.id_urgencia=a.id_urgencia",
+    "CREATE OR REPLACE VIEW conversaciones_urgencia AS SELECT a.id_consulta,a.id,a.Consulta,a.Respuesta,a.fuentes,a.estado_respuesta,a.fecha_creacion,a.fecha_respuesta,a.valoracion,a.idioma,a.id_categoria,cat.nombre categoria,a.id_urgencia,urg.nombre urgencia,c.nombre nombre,c.apellido apellido,c.email email FROM atencion_cliente a JOIN clientes c ON c.id_cliente=a.id JOIN categoria cat ON cat.id_categoria=a.id_categoria JOIN urgencia urg ON urg.id_urgencia=a.id_urgencia",
   );
   await classifyHistory();
   await seedPasswords();

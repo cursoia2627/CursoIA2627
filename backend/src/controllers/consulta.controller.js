@@ -45,7 +45,7 @@ async function create(req, res) {
   res
     .status(201)
     .json({
-      data: await service.create(parse(consultaBody, req.body), req.user),
+      data: await service.create(parse(consultaBody, req.body), req.user, req.idioma),
     });
 }
 async function update(req, res) {

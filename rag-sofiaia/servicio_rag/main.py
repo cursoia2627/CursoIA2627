@@ -195,11 +195,12 @@ def buscar(consulta: Consulta, x_api_key: str | None = Header(default=None)):
     # Ni el contexto ni las fuentes deben incluir consultas/respuestas previas.
     resultados = documentos[:consulta.k]
     fuentes = sorted({resultado["fuente"] for resultado in resultados})
-    log.info(
-        "Búsqueda completada: hay_contexto=%s fragmentos=%d fuentes=%s",
-        bool(resultados),
-        len(resultados),
-        ",".join(fuentes),
+    print(
+        "RAG búsqueda: "
+        f"hay_contexto={bool(resultados)} "
+        f"fragmentos={len(resultados)} "
+        f"fuentes={','.join(fuentes)}",
+        flush=True,
     )
 
     return {

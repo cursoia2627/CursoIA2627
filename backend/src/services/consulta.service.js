@@ -1,7 +1,7 @@
 
 const pool = require("../db/pool");
 async function list(
-  { limit, offset, estado_respuesta, id, id_categoria, id_urgencia },
+  { limit, offset, estado_respuesta, id, id_categoria, id_urgencia, idioma },
   user,
 ) {
   const f = [],
@@ -14,6 +14,10 @@ async function list(
   if (scopedId) {
     f.push("id=?");
     v.push(scopedId);
+  }
+  if (idioma && idioma !== "todos") {
+    f.push("idioma=?");
+    v.push(idioma);
   }
   if (id_categoria) {
     f.push("id_categoria=?");
@@ -168,11 +172,11 @@ async function porcentajeClientesSatisfechos() {
   };
 }
 
-async function create(data, user) {
+async function create(data, user, idioma = "es") {
   const id = user.Rol === "Administrador" ? data.id : user.id_cliente;
   const [r] = await pool.query(
-    "INSERT INTO atencion_cliente(id,Consulta,id_categoria,id_urgencia) VALUES(?,?,?,?)",
-    [id, data.Consulta, data.id_categoria ?? 7, data.id_urgencia ?? 4],
+    "INSERT INTO atencion_cliente(id,Consulta,idioma,id_categoria,id_urgencia) VALUES(?,?,?,?,?)",
+    [id, data.Consulta, idioma, data.id_categoria ?? 7, data.id_urgencia ?? 4],
   );
   return get(r.insertId, user);
 }

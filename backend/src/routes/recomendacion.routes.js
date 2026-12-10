@@ -1,5 +1,7 @@
 
 const router = require("express").Router();
+const { z } = require("zod");
+const { IDIOMAS } = require("../i18n/idiomas");
 const pool = require("../db/pool");
 const asyncHandler = require("../middleware/async-handler");
 const { AppError } = require("../middleware/error-handler");
@@ -8,15 +10,23 @@ const { createProvider } = require("../services/ai-provider");
 const { generarRecomendacionesConGemini } = require("../services/recomendaciones-ia.service");
 const { obtenerDatosAnalisis } = require("../services/recomendaciones-analisis.service");
 
-const selectRows = "SELECT r.id_recomendacion AS id,r.id_cliente AS cliente_id,CONCAT_WS(' ',c.nombre,c.apellido) AS cliente_nombre,r.necesidad,r.titulo,r.descripcion AS recomendacion,r.fecha_creacion AS fecha FROM recomendaciones r LEFT JOIN clientes c ON c.id_cliente=r.id_cliente";
+const selectRows = "SELECT r.id_recomendacion AS id,r.id_cliente AS cliente_id,CONCAT_WS(' ',c.nombre,c.apellido) AS cliente_nombre,r.necesidad,r.titulo,r.descripcion AS recomendacion,r.idioma,r.fecha_creacion AS fecha FROM recomendaciones r LEFT JOIN clientes c ON c.id_cliente=r.id_cliente";
+function idiomaFiltro(req) {
+  if (req.query.idioma === undefined) return null;
+  const parsed = z.enum([...IDIOMAS, "todos"]).safeParse(req.query.idioma);
+  if (!parsed.success) throw new AppError(400, "Filtro de idioma no válido.", "VALIDATION_ERROR");
+  return parsed.data;
+}
 
 router.get("/analisis", asyncHandler(async (req, res) => {
   if (req.user?.Rol !== "Administrador")
     throw new AppError(403, "Solo los administradores pueden consultar los análisis globales.", "FORBIDDEN");
 
+  const idioma = idiomaFiltro(req);
+  const filtraIdioma = idioma && idioma !== "todos";
   const [registros] = await pool.query(
-    "SELECT id_recomendacion AS id,titulo,descripcion AS recomendaciones,fecha_creacion AS fechaGeneracion FROM recomendaciones WHERE necesidad = ? AND id_cliente IS NULL ORDER BY id_recomendacion DESC LIMIT 30",
-    ["ANALISIS_GLOBAL"]
+    "SELECT id_recomendacion AS id,titulo,descripcion AS recomendaciones,idioma,fecha_creacion AS fechaGeneracion FROM recomendaciones WHERE necesidad = ? AND id_cliente IS NULL" + (filtraIdioma ? " AND idioma=?" : "") + " ORDER BY id_recomendacion DESC LIMIT 30",
+    filtraIdioma ? ["ANALISIS_GLOBAL", idioma] : ["ANALISIS_GLOBAL"]
   );
 
   res.json({ data: registros });
@@ -24,8 +34,12 @@ router.get("/analisis", asyncHandler(async (req, res) => {
 
 router.get("/", asyncHandler(async (req, res) => {
   const admin = req.user.Rol === "Administrador";
-  const where = admin ? "" : " WHERE r.id_cliente=?";
-  const args = admin ? [] : [req.user.id_cliente];
+  const idioma = idiomaFiltro(req);
+  const filtros = [];
+  const args = [];
+  if (!admin) { filtros.push("r.id_cliente=?"); args.push(req.user.id_cliente); }
+  if (idioma && idioma !== "todos") { filtros.push("r.idioma=?"); args.push(idioma); }
+  const where = filtros.length ? " WHERE " + filtros.join(" AND ") : "";
   const [items] = await pool.query(
     selectRows + where + " ORDER BY r.fecha_creacion DESC,r.id_recomendacion DESC LIMIT 100",
     args,

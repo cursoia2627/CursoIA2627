@@ -16,6 +16,7 @@ const {
   requireRole,
   requireSelfOrAdmin,
 } = require("./middleware/auth");
+const { resolverIdioma } = require("./i18n/idiomas");
 const {
   AppError,
   notFound,
@@ -61,6 +62,7 @@ app.use(express.json({ limit: "1mb" }));
 app.get("/api/health", (req, res) => res.json({ status: "ok" }));
 app.use("/api/auth", authRoutes);
 app.use("/api", requireAuth);
+app.use("/api", resolverIdioma);
 app.use("/api/dashboard", requireRole("Administrador"));
 app.get("/api/ia/status", (req, res) => {
   const { readAiConfig } = require("./config/ai");

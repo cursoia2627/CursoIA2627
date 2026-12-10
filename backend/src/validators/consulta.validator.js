@@ -1,4 +1,5 @@
 const { z } = require("zod");
+const { IDIOMAS } = require("../i18n/idiomas");
 const consultaBody = z
   .object({
     id: z.coerce.number().int().positive(),
@@ -36,6 +37,7 @@ const listQuery = z.object({
   id: z.coerce.number().int().positive().optional(),
   id_categoria: z.coerce.number().int().positive().optional(),
   id_urgencia: z.coerce.number().int().positive().optional(),
+  idioma: z.enum([...IDIOMAS, "todos"]).optional(),
 });
 
 module.exports = {
